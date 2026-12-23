@@ -1,0 +1,23 @@
+{
+  "group": "world",
+  "directory": "f7a63395f8a9-8fbfe7cb0ec1-7fba4d245756-9a330e1c",
+  "qa": "WorldPortChecks.java",
+  "jars": [
+    "ImmersiveCraft-LocalPort-1.16.5-0.2.0.jar",
+    "SonarCore-LocalPort-1.16.5-0.2.0.jar",
+    "Totemic-LocalPort-1.16.5-0.2.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "ImmersiveCraft-LocalPort-1.16.5-0.2.0.jar": "f7a63395f8a9fd58b7eedf83caa2d2789f3e05e9a532bcc54bd46eec5165fc30",
+    "SonarCore-LocalPort-1.16.5-0.2.0.jar": "8fbfe7cb0ec19d0d4815310d3839d46b4a21ba854e12c08c94fbcfa2329274c2",
+    "Totemic-LocalPort-1.16.5-0.2.0.jar": "7fba4d245756cc09ab229f35897bfac646c77842293cfe696112ccb58ec14ba1",
+    "WorldPortChecks.java": "9a330e1cfccc1e1803840f9909cbcd2ea75acfdbaf91713e97bb1bf8589de4b6"
+  },
+  "bytes": {
+    "ImmersiveCraft-LocalPort-1.16.5-0.2.0.jar": 96551,
+    "SonarCore-LocalPort-1.16.5-0.2.0.jar": 1717757,
+    "Totemic-LocalPort-1.16.5-0.2.0.jar": 703578,
+    "WorldPortChecks.java": 50770
+  }
+}

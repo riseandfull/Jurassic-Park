@@ -1,0 +1,17 @@
+{
+  "group": "aa",
+  "directory": "v49-2abf3c529d6a-42798883",
+  "qa": "ActuallyChecks.java",
+  "jars": [
+    "ActuallyAdditions-1.16.5-1.1.52-local.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "ActuallyAdditions-1.16.5-1.1.52-local.jar": "2abf3c529d6a4d0a35d758a046ffa088cc072af0bd6e583b59a725ec512865e8",
+    "ActuallyChecks.java": "42798883d6ed3e9c7ddc0c1579bd7db026d733edbe29965c0dfe7ec99e302788"
+  },
+  "bytes": {
+    "ActuallyAdditions-1.16.5-1.1.52-local.jar": 4757459,
+    "ActuallyChecks.java": 184070
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "BSL_v10.1.9.zip": {
+    "发布页": "https://modrinth.com/shader/Q1vvjJYV/version/UOovZBcu",
+    "下载": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "0bea021966f5762306285c41234e1edb6e096ec0423a4ec5b99307df77a31d16"
+  },
+  "Sildur's Vibrant Shaders v2.03 High-MB.zip": {
+    "发布页": "https://modrinth.com/shader/z8EjLYqN/version/1weNC98Q",
+    "下载": "https://cdn.modrinth.com/data/z8EjLYqN/versions/1weNC98Q/Sildur%27s%20Vibrant%20Shaders%20v2.03%20High-MB.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "465000f0c131de60c7f2b0721e98bcae61a69a18fe676d7774f873b4abc9ad75"
+  },
+  "Trilitons V8.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/trilitons-shaders/files/3320707",
+    "下载": "https://mediafilez.forgecdn.net/files/3320/707/%C2%A7e%C2%A7lTriliton%60s%20%C2%A74%C2%A7lV8%20%C2%A7e%C2%A7lShaders%C2%A7f.zip",
+    "校验": "ZIP CRC 通过，文件名去除颜色控制符",
+    "sha256": "c293b3ec27d7f6d18a23d620a755bca368c08d2ce4863cdceec907d6ecbca76a"
+  },
+  "Sildur's Vibrant Shaders v2.03 High.zip": {
+    "发布页": "https://modrinth.com/shader/z8EjLYqN/version/ZQJe6Mwe",
+    "下载": "https://cdn.modrinth.com/data/z8EjLYqN/versions/ZQJe6Mwe/Sildur%27s%20Vibrant%20Shaders%20v2.03%20High.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "e3a9ea9d2a142886b5050e46f5564ac3bc674aa01fc66ededd5c399f84a72d7e"
+  },
+  "Sildur's Vibrant Shaders v2.03 Lite.zip": {
+    "发布页": "https://modrinth.com/shader/z8EjLYqN/version/SEpSF2zg",
+    "下载": "https://cdn.modrinth.com/data/z8EjLYqN/versions/SEpSF2zg/Sildur%27s%20Vibrant%20Shaders%20v2.03%20Lite.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "60fff4eb0a242e13303850281d0e37d0e9ce5530a54403101079831ca6cd346a"
+  },
+  "Sildur's Vibrant Shaders v2.03 Extreme.zip": {
+    "发布页": "https://modrinth.com/shader/z8EjLYqN/version/JrN3IQ5R",
+    "下载": "https://cdn.modrinth.com/data/z8EjLYqN/versions/JrN3IQ5R/Sildur%27s%20Vibrant%20Shaders%20v2.03%20Extreme.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "529231452963c44a74c832cf80f95c63a3175a59e8b0dc1524e288fe9d81ade0"
+  },
+  "Sildur's Vibrant Shaders v2.03 Medium.zip": {
+    "发布页": "https://modrinth.com/shader/z8EjLYqN/version/jJN881Rl",
+    "下载": "https://cdn.modrinth.com/data/z8EjLYqN/versions/jJN881Rl/Sildur%27s%20Vibrant%20Shaders%20v2.03%20Medium.zip",
+    "校验": "Modrinth SHA-512、ZIP CRC 均通过",
+    "sha256": "49e63361afb77b3fabadbbe3215b8f94864ec320a87f96ddcba01b322e5d67bd"
+  },
+  "Chocapic13_V9_Extreme.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/chocapic13-shaders/files/3059792",
+    "下载": "https://mediafilez.forgecdn.net/files/3059/792/Chocapic13_V9.zip",
+    "校验": "外层 ZIP 与内层 ZIP CRC 均通过",
+    "sha256": "624e2d1faf14cf034878b20ef2b0ad919dfdcce8608b4400236a846a7add335d"
+  },
+  "Chocapic13_V9_High.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/chocapic13-shaders/files/3059792",
+    "下载": "https://mediafilez.forgecdn.net/files/3059/792/Chocapic13_V9.zip",
+    "校验": "外层 ZIP 与内层 ZIP CRC 均通过",
+    "sha256": "54912b48ed64bc650b888abaffacf881b1a317a25b97894c280b08f3e9f65e26"
+  },
+  "Chocapic13_V9_Low.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/chocapic13-shaders/files/3059792",
+    "下载": "https://mediafilez.forgecdn.net/files/3059/792/Chocapic13_V9.zip",
+    "校验": "外层 ZIP 与内层 ZIP CRC 均通过",
+    "sha256": "13e39a0e93831f64c7781336b08d68753b4116b41c76c951c1811e90ab7c4f05"
+  },
+  "Chocapic13_V9_Medium.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/chocapic13-shaders/files/3059792",
+    "下载": "https://mediafilez.forgecdn.net/files/3059/792/Chocapic13_V9.zip",
+    "校验": "外层 ZIP 与内层 ZIP CRC 均通过",
+    "sha256": "b9da25ed0f694a59db66cb25f5b6209a3381a84bb3153127efd011c88c0cb4d3"
+  },
+  "Chocapic13_V9_Ultra.zip": {
+    "发布页": "https://www.curseforge.com/minecraft/shaders/chocapic13-shaders/files/3059792",
+    "下载": "https://mediafilez.forgecdn.net/files/3059/792/Chocapic13_V9.zip",
+    "校验": "外层 ZIP 与内层 ZIP CRC 均通过",
+    "sha256": "740c82d43d4c79dc56897a01a857d56163c68c4d4638dba12c9b36d9cf567859"
+  },
+  "RRe36-shader_v10.1.zip": {
+    "发布页": "https://rre36.com/legacy/rre36s-shader/rre36s-shader-v10",
+    "下载": "https://github.com/rre36/glsl_rshader/releases/download/v10.1/RRe36-shader_v10.1.zip",
+    "校验": "ZIP CRC 通过，上游注明 1.13 及以上方块映射",
+    "sha256": "07e0102336f4c3eedc36807f240d8dd6c88c90532ac7e51081095c586a7b71d3"
+  },
+  "Continuum-2.0.5.zip": {
+    "发布页": "https://continuum.graphics/downloads/",
+    "下载": "https://checkout.continuum.graphics/downloads",
+    "校验": "官方站获取、ZIP CRC 通过，2.1 正式版需 Focal Engine",
+    "sha256": "e569b6075e8e7364e28b64f74887c43808ee4c1f4db5a3b679858b206d81087c"
+  }
+}

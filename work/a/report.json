@@ -1,0 +1,590 @@
+[
+  {
+    "original": "[1.10.2]SimplyCaterpillar-Forge-6.0.1.19.jar",
+    "original_sha256": "442ab886a56be45840fe548d545b506a8bb37764d2f1b9168597fe731aab080d",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/simply-caterpillar",
+    "title": "Simply Caterpillar",
+    "status": "本地移植",
+    "note": "3×3 自动掘进、燃料、七种组件、储物、收集、焚烧、基础加固和装饰。改用箱式容器，未移植旧教程界面、任意图案编辑器、存档格式及独立钻片占位方块。",
+    "source": "https://github.com/The-Fireplace-Minecraft-Mods/Simply-Caterpillar",
+    "files": [
+      {
+        "file": "Jurassic-simplycaterpillar-1.16.5-local-1.0.0.jar",
+        "sha256": "e03f83f8ace805944f69a75b9e41cfdbfa1553f065c952f1b92361681c82b978",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "[不再有合成冲突]NoMoreRecipeConflict-0.5(1.10.2)-CN.jar",
+    "original_sha256": "694cfa4219bf1261e496964461df83d5d636a37ecbd22eb6948e722692f28fb7",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/stimmedcow-nomorerecipeconflict",
+    "title": "stimmedcow : NoMoreRecipeConflict",
+    "status": "待移植",
+    "note": "原项目最后发行版支持 1.12.2，需重写合成菜单与网络同步。",
+    "source": "https://github.com/MinecraftIsTooEasy/NoMoreRecipeConflict",
+    "files": []
+  },
+  {
+    "original": "[丰收工艺]Pam's HarvestCraft 1.9.4-1.10.2c-CN.jar",
+    "original_sha256": "4966039f0fbf287859a90a53424609a65fb77ad0ee0d97b5a2d1f08855aa89dd",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft",
+    "title": "Pam's HarvestCraft",
+    "status": "官方拆分",
+    "note": "Pam 将项目拆成四个组件。文件名含 1.16.3，全部明确标注支持 Forge 1.16.5。",
+    "source": "",
+    "files": [
+      {
+        "file": "pamhc2foodcore-1.16.3-1.0.2.jar",
+        "sha256": "e4414d35013e746e5b06256a08dd957a814b17cebcb035899a84a3692d08b544",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core/files/3190867",
+        "project": 372534,
+        "file_id": 3190867,
+        "release": "release",
+        "published": "2021-02-03T03:20:11.03Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "pamhc2crops-1.16.3-1.0.2.jar",
+        "sha256": "5ebb51293d3e56ccf93875b7a4943577d78c1ee79401115230bb28cebbc7e832",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops/files/3276350",
+        "project": 361385,
+        "file_id": 3276350,
+        "release": "release",
+        "published": "2021-04-14T22:33:15.783Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "pamhc2trees-1.16.3-1.0.2.jar",
+        "sha256": "58e3444292f82c43a8faa64c9765106b03fc6ee442609ac72c5bfe72e93b8198",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees/files/4767276",
+        "project": 365460,
+        "file_id": 4767276,
+        "release": "release",
+        "published": "2023-09-24T18:50:33.493Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "pamhc2foodextended-1.16.3-1.0.5.jar",
+        "sha256": "667d7369cea60a4fdd23eefaec310025dedddc858424c0900ea3443352b55512",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-extended/files/4767274",
+        "project": 402231,
+        "file_id": 4767274,
+        "release": "release",
+        "published": "2023-09-24T18:49:12.027Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "[更多剪刀的用处]MoreShearables1.2.1-1.10.2（Chopper汉化）.jar",
+    "original_sha256": "dcd596a4eaf1a215d09369713ac4e86e23a2d1a125715b1a48f5a3ce5da9e698",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/more-shearables",
+    "title": "More Shearables",
+    "status": "本地移植",
+    "note": "剪取六种生物、回复、苦力怕互动、两套皮甲与仇恨效果。保留实体和装备，改用时间及环境条件恢复。未替换剪后生物外观。",
+    "source": "",
+    "files": [
+      {
+        "file": "Jurassic-shear-1.16.5-local-1.0.0.jar",
+        "sha256": "398df1eccceb2ee3d91eb223c14df031ed98330fb9829e8396dc67118c63d09b",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "[合成指南书]GuideBook-1.9.4-1.6.2-CN.jar",
+    "original_sha256": "1c1878439676943a6d9c561ac54c4ca195a67f4163034b09b63a01699960c32c",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/guide-book",
+    "title": "Guide Book",
+    "status": "待移植",
+    "note": "Creysys 原作无 1.16.5，gigaherz 的 Guidebook 是另一项目。",
+    "source": "https://github.com/Creysys/GuideBook",
+    "files": []
+  },
+  {
+    "original": "[环境音乐]Ambience-1.0-5-MC[1.10-1.10.2].jar",
+    "original_sha256": "3c15fd94bb723420165d9c66bf01b7a6639e44cb47fb758010930860ed6c5481",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/ambience-music-mod",
+    "title": "Ambience (Music Mod)",
+    "status": "同源移植",
+    "note": "Ambience Extras 基于 Vazkii 公开源码，当前提供 1.16.5 Alpha。原音乐配置为关闭，音乐文件夹为空。",
+    "source": "https://github.com/viniciusgf2/Ambience",
+    "files": [
+      {
+        "file": "Ambience-1.16.5-1.0.0.jar",
+        "sha256": "eb7027a0b5b864c01e7cdf75699a866dc9b6aa8e219a7143ecbd861adcb8177f",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ambience-extras/files/3412113",
+        "project": 384460,
+        "file_id": 3412113,
+        "release": "alpha",
+        "published": "2021-08-03T21:32:29.693Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "[滤水器][1.9.4-1.10.2]WaterStrainer-1.1.0.jar",
+    "original_sha256": "65f0eb42e071ac0ff1c75ce88ff9e87dcd63d908dee2416e8b8181d68ea16807",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/water-strainer",
+    "title": "Water Strainer",
+    "status": "同项目",
+    "note": "文件名标有 1.16.3，作者标注支持 Forge 1.16.5。",
+    "source": "",
+    "files": [
+      {
+        "file": "WaterStrainer-1.16.3-10.0.0.jar",
+        "sha256": "d733b2015df3a5e48c71bbfcfd29ba2e76f4d51ab3a6bd0b9c631548192c13b3",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/water-strainer/files/3073517",
+        "project": 246939,
+        "file_id": 3073517,
+        "release": "release",
+        "published": "2020-10-06T18:55:04.067Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "ActuallyAdditions-1.10.2-r59.jar",
+    "original_sha256": "4cb32cd6035bcb4103fc44ade59009a152849478f7f9fd20298f59b2be87c4d1",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/actually-additions",
+    "title": "Actually Additions",
+    "status": "待移植",
+    "note": "上游发行文件跳过 1.16.5，需重写注册、方块实体、能源和世界生成。",
+    "source": "https://github.com/Ellpeck/ActuallyAdditions",
+    "files": []
+  },
+  {
+    "original": "Apple-Shields-Mod-1.10.2.jar",
+    "original_sha256": "8c88e0428400e9980be625e4add2eef4d5e94a2403db0e048fd8cc320274cff7",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/apple-shields-mod",
+    "title": "Apple Shields Mod",
+    "status": "本地移植",
+    "note": "五种苹果盾、白苹果、自动修复和铁砧修复。RF 改用 Forge Energy，盾牌使用新模型及原版格挡声音。",
+    "source": "https://github.com/vadis365/AppleShields",
+    "files": [
+      {
+        "file": "Jurassic-apple_shields-1.16.5-local-1.0.0.jar",
+        "sha256": "da88bca919d9d3d8534d063ac9fa853f73e79edf5b361e5404abe279c5c1d5a6",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "AppleCore-1.10.2.jar",
+    "original_sha256": "7efe6183f4de91e9574add6e807d1cb7988d8e495e914f4af77ec67a1f0afbc3",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/applecore",
+    "title": "AppleCore",
+    "status": "本地移植",
+    "note": "适配营养查询、饥饿和耗尽读写、进食通知与作物成长事件。Diet 处理膳食衰减。未移植旧 ASM 注入、全部体力事件和 GUI，原版 1.10.2 附属模组不能直接加载。",
+    "source": "https://github.com/squeek502/AppleCore",
+    "files": [
+      {
+        "file": "Jurassic-applecore-1.16.5-local-1.0.0.jar",
+        "sha256": "281f1971bf80c24b1c8dbc145a1475b51bbf3481552948529b7552b6123c8e71",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "Baubles-Mod-1.9.4.jar",
+    "original_sha256": "e95445dbe887afec9b4f2890fb8c1d9c1884badf54c76b10716461c5920b1d53",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/baubles",
+    "title": "Baubles",
+    "status": "同源移植",
+    "note": "Baubles Reborn 及同作者界面模块，保留饰品栏，未保留原版矿工戒指。",
+    "source": "https://github.com/lazyMods/Baubles",
+    "files": [
+      {
+        "file": "baubles-1.8.7.1-1.16.5.jar",
+        "sha256": "c07e39a9d5eac43e795d539d79f90c9bf7b0461731e5234d52495c26b65696e6",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/baubles-reborn/files/3339230",
+        "project": 366844,
+        "file_id": 3339230,
+        "release": "release",
+        "published": "2021-06-05T18:06:41.98Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "baublesinterface-1.0.0.1.jar",
+        "sha256": "a609eabd3cc5cd43bcc232f03711cba1544689a1b2ffa5d5299a656f76021e3d",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/baubles-interface/files/3376604",
+        "project": 497223,
+        "file_id": 3376604,
+        "release": "release",
+        "published": "2021-07-04T21:07:01.453Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "BdLib-1.10.2.jar",
+    "original_sha256": "04fa929a0f2db456780c84980e4143df5e7fc6e9da6553bfd7717d754b6edc3f",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/bdlib",
+    "title": "BdLib",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "bdlib-1.17.1.11-mc1.16.5.jar",
+        "sha256": "0a58c7e8c66cd65d71a10375dd18c29221c1b98b2db68e4a8bd0653014fc88ad",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/bdlib/files/3361259",
+        "project": 70496,
+        "file_id": 3361259,
+        "release": "release",
+        "published": "2021-06-22T17:51:20.797Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "ScalableCatsForce-2.13.10-build-11-with-library.jar",
+        "sha256": "018c4a78378221fe28eaceabb8c847eebfa0050a765c514e66812ed226791ea9",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force/files/4059962",
+        "project": 320926,
+        "file_id": 4059962,
+        "release": "release",
+        "published": "2022-10-31T14:58:00.133Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Binocular-Mod-1.10.2.jar",
+    "original_sha256": "b35f19f36779bdeae9b104c5b3f7a61f6689026dc61aabf2559007023e624e9c",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/binocular",
+    "title": "Binocular",
+    "status": "本地移植",
+    "note": "右键观察、滚轮变焦、锁定、夜视、测距和会话内六个目标标记。旧版存盘坐标列表与传送功能未移植。",
+    "source": "",
+    "files": [
+      {
+        "file": "Jurassic-binocular-1.16.5-local-1.0.0.jar",
+        "sha256": "5757be46043146c5706dd5a261a25c78eb73ec69bc04ff034b5cdc8f04bdc47b",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "Bouncing-Balls-Mod-1.10.2.jar",
+    "original_sha256": "52937555ca2d886af6ad37020b939f2786dc9d07df7bed9a4fbe4dee3a84b7d7",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/bouncing-balls",
+    "title": "Bouncing Balls",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "bouncing-balls-1.16.5-11.0.0.jar",
+        "sha256": "e7af5c0bd2a0ca56a7e408d780524e4a7eec123d5e51972a53075f8755b6140b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/bouncing-balls/files/3903982",
+        "project": 246030,
+        "file_id": 3903982,
+        "release": "release",
+        "published": "2022-07-28T13:11:06.26Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "bouncing-balls-api-1.16.5-1.1.1.0.jar",
+        "sha256": "12cc96b84d4df924b725523a659e558fb3e82795c3c7579702798e0a12fe5239",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/bouncing-balls-api/files/3909504",
+        "project": 651871,
+        "file_id": 3909504,
+        "release": "release",
+        "published": "2022-07-31T14:03:09.25Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Bullseye-Mod-1.10.2.jar",
+    "original_sha256": "043dbd6198d1e370b56f1829cc24b9b0ae1da0919171f1369ed9af19889ddd50",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/bullseye",
+    "title": "Bullseye",
+    "status": "待移植",
+    "note": "原项目最高支持 1.12.2。",
+    "source": "https://github.com/Glitchfiend/Bullseye",
+    "files": []
+  },
+  {
+    "original": "CodeChickenCore-1.10.2-Latest.jar",
+    "original_sha256": "def5a5789e471281aa8252a6316a0e01e05726870103f157511a6b1f96ac3d27",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/codechicken-core-1-8",
+    "title": "CodeChicken Core 1.8.+",
+    "status": "官方合并",
+    "note": "作者已将本项目并入 CodeChickenLib，与其共用一个文件。",
+    "source": "",
+    "files": [
+      {
+        "file": "CodeChickenLib-1.16.5-4.0.7.445-universal.jar",
+        "sha256": "c826289fe240b876cdc54d974cb23a841ca8a68251f8f0f9463cd08ccab0750b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8/files/3681973",
+        "project": 242818,
+        "file_id": 3681973,
+        "release": "release",
+        "published": "2022-03-08T17:22:34.783Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "1.10.2/CodeChickenLib-1.10.2-2.2.2.51-universal.jar",
+    "original_sha256": "a994ad5d3ec79f63897d71f381b432ad3220348089b9a2f5d8a4f96e537f9390",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8",
+    "title": "CodeChicken Lib 1.8.+",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "CodeChickenLib-1.16.5-4.0.7.445-universal.jar",
+        "sha256": "c826289fe240b876cdc54d974cb23a841ca8a68251f8f0f9463cd08ccab0750b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8/files/3681973",
+        "project": 242818,
+        "file_id": 3681973,
+        "release": "release",
+        "published": "2022-03-08T17:22:34.783Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "ColossalChests-for 1.10.2.jar",
+    "original_sha256": "16cddff82a39cc57e8518fc841b9575203084111bc338ab5af1279869ea0b28f",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/colossal-chests",
+    "title": "Colossal Chests",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "ColossalChests-1.16.5-1.8.0.jar",
+        "sha256": "3772bdffc0c18bd60f491939de0cd1cfdba978c766d2e854aa78888b52e7bc8b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/colossal-chests/files/3474923",
+        "project": 237875,
+        "file_id": 3474923,
+        "release": "release",
+        "published": "2021-09-27T17:40:42.743Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "CookingForBlockheads_1.10.2-4.1.12.jar",
+    "original_sha256": "42a72e619af16b1ce4916278cb6f72ce87b9621cdf4bcf212bcb1464d5729334",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads",
+    "title": "Cooking for Blockheads",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "CookingForBlockheads_1.16.5-9.3.4.jar",
+        "sha256": "f15e0dd72def3b4f36b03e5175f4fb94853dce0128abae050531312f384a1dc4",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads/files/3445172",
+        "project": 231484,
+        "file_id": 3445172,
+        "release": "release",
+        "published": "2021-08-31T19:25:34.413Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Custom-Drones-Mod-1.10.2.jar",
+    "original_sha256": "59e038a8c422b8c6d2d69bbfc966344ea4fc750b6dad3b61a1ac87030fa3efb8",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/customdrones",
+    "title": "CustomDrones",
+    "status": "本地移植",
+    "note": "四级无人机、42 种功能模块、控制器、收集与卸货、飞行、运输、采矿、战斗和镜头。重写实体与模型，固定同等级装配，简化工作台、路径、涂装及界面，未兼容旧机体存档。",
+    "source": "https://github.com/nekomeowww/CustomDrones",
+    "files": [
+      {
+        "file": "Jurassic-drones-1.16.5-local-1.0.0.jar",
+        "sha256": "5a218be49c2acc68648dec55379c74ffe086d180e20b637ccadf8f032bef97c9",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "CustomSkinLoader_1.10-13.11a.jar",
+    "original_sha256": "1b932d03bcd37c9a1d6bf0cfa1960b4cfa0d2bfc7fa539eba66af65c2276440c",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/customskinloader",
+    "title": "CustomSkinLoader",
+    "status": "同项目",
+    "note": "15.1 首次启动缺少 IFakeIResourceManager 类，回退 14.28 ForgeV1 版。",
+    "source": "",
+    "files": [
+      {
+        "file": "CustomSkinLoader_ForgeV1-14.28.jar",
+        "sha256": "e43409dcc9476629a0295d1662c79dcf106f43e4d943cefd75d8e6feebc3362d",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/customskinloader/files/7822526",
+        "project": 286924,
+        "file_id": 7822526,
+        "release": "release",
+        "published": "2026-03-27T12:41:01Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "cyberware-1.9.4-1.10.2-beta-0.1.12[汉化].jar",
+    "original_sha256": "42b5ba72fc0ab29e47727808bf7c9fcfad1909fa36b9f9d21c03ec95af02943f",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/cyberware",
+    "title": "Cyberware",
+    "status": "本地移植",
+    "note": "手术、充电、40 个义体、精华排异、机械僵尸、经验胶囊与抑制药。重写操作、供电及效果，未恢复旧版器官移除、人体模型、独立手术界面及跨模组 API。",
+    "source": "https://github.com/Flaxbeard/Cyberware",
+    "files": [
+      {
+        "file": "Jurassic-cyberware-1.16.5-local-1.0.0.jar",
+        "sha256": "f9cf9c4d79e24e7bf7a28a1d39ea365d3f0f07e9cf4000ca89bbb960f284d90d",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "CyclopsCore-1.10.2-0.7.3.jar",
+    "original_sha256": "13c98fe4ffc71b3487cded02d8e748ac730f4e8c89821681ef9c21e2f535166e",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core",
+    "title": "Cyclops Core",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "CyclopsCore-1.16.5-1.13.0.jar",
+        "sha256": "987be73ec4b2c38ff6b25c2e4693b8e1a9631c7fdf812e0b03e8d0654d56078b",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/3900678",
+        "project": 232758,
+        "file_id": 3900678,
+        "release": "release",
+        "published": "2022-07-26T15:39:08.467Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Durability Show-1.9.4-3.1.1.jar",
+    "original_sha256": "323058f45ffce59733f62ea48d303b32e50ed76fa446f4f405fcf18c9fca90de",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/durability-show",
+    "title": "Durability Show",
+    "status": "本地移植",
+    "note": "右下角装备与双手耐久度、提示和 H 显隐。采用原包位置及颜色，未移植旧版配置页面和渐变动画。",
+    "source": "",
+    "files": [
+      {
+        "file": "Jurassic-durabilityshow-1.16.5-local-1.0.0.jar",
+        "sha256": "8b2b53e44d53251381e26af155dda19574dc2cdb49bbab49fcab0a052e8e2c10",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "Dynamic-Lights-Mod-1.10.2.jar",
+    "original_sha256": "fc72c46cb58e5db2d2cad9d1a72faf88c32d9aad58dc02a7bba516b9dff18a7f",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/dynamic-lights",
+    "title": "Dynamic Lights",
+    "status": "同项目",
+    "note": "若同时使用 OptiFine，请避免重复启用两套动态光源。",
+    "source": "",
+    "files": [
+      {
+        "file": "dynamiclights-1.16.5.1.jar",
+        "sha256": "ccc188be3139af5e71b4a675cf5ce8ea46b80f2be5eaec57a65dcbf47ac0460c",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/dynamic-lights/files/3381556",
+        "project": 227874,
+        "file_id": 3381556,
+        "release": "release",
+        "published": "2021-07-08T18:07:20.863Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Ender-Storage-Mod-1.10.2.jar",
+    "original_sha256": "655700fcc65ea43e7f788baa40f41752db43bd5a9f00888a957d54896b3a9cfa",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8",
+    "title": "Ender Storage 1.8.+",
+    "status": "同项目",
+    "note": "",
+    "source": "",
+    "files": [
+      {
+        "file": "EnderStorage-1.16.5-2.8.0.170-universal.jar",
+        "sha256": "4c0692751249f84cd0c33da5231c899c578618720236efa7a4aab9d858507b2a",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8/files/3737982",
+        "project": 245174,
+        "file_id": 3737982,
+        "release": "release",
+        "published": "2022-04-07T07:57:24.04Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Experience-Rings-Mod-1.10.2.jar",
+    "original_sha256": "6e6bc83d5b2dc49c744de0dd14c959715baf8f43b7f2addcd1c44bc3a7456212",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/experience-rings",
+    "title": "Experience Rings",
+    "status": "本地移植",
+    "note": "三种经验戒指、地牢获取、两级升级、分解、储存与佩戴拾取。使用 Baubles Reborn。只允许向其他玩家转出已存经验，移除旧版随机夺取经验。",
+    "source": "",
+    "files": [
+      {
+        "file": "Jurassic-xprings-1.16.5-local-1.0.0.jar",
+        "sha256": "7428f8b017946ae66ac197c11e97cc61cf4d0c6d21ebf1cbcd87f2a247b586a2",
+        "target": "1.16.5",
+        "url": null
+      }
+    ]
+  },
+  {
+    "original": "Flight-Simulator-Mod-1.10.2.jar",
+    "original_sha256": "6cfad20ef7ea0e86d9d833c9379749c18c91750a1fc18a415c7693a85a5f08af",
+    "project": "https://www.curseforge.com/minecraft/mc-mods/minecraft-flight-simulator",
+    "title": "Minecraft Flight Simulator",
+    "status": "官方后继",
+    "note": "MFS 原作者明确转向 MTS，现更名为 Immersive Vehicles。附官方飞机等载具内容包。",
+    "source": "https://github.com/DonBruce64/MinecraftTransportSimulator",
+    "files": [
+      {
+        "file": "Immersive-Vehicles-1.16.5-25.0.0.jar",
+        "sha256": "1935d934e28d358119ef9e638f78407430a54b956dfdaa49cdb035d391b0fa0e",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator/files/10155440",
+        "project": 286703,
+        "file_id": 10155440,
+        "release": "release",
+        "published": "2026-12-09T04:04:38.4Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "MTS-Official-Pack-1.16.5-V30.jar",
+        "sha256": "0110eeaec6853010bca542dc1101b04d083eed2102323ca83787359b881da96f",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/transport-simulator-official-vehicle-set/files/10156179",
+        "project": 292217,
+        "file_id": 10156179,
+        "release": "release",
+        "published": "2026-12-09T05:22:53.083Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "h3ntlibs/h3nt-commonutils-1.9.4-2.2.2.jar",
+    "original_sha256": "b43520913fabf3a60382a67a0a19e02d5c6045510c9831ed197bcdb2451de631",
+    "project": null,
+    "title": "h3nt-commonutils",
+    "status": "待移植",
+    "note": "TwinTails 的 h3nt-commonutils 依赖，原文件无独立 mod ID。",
+    "source": "",
+    "files": []
+  }
+]

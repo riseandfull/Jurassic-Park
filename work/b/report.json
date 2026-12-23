@@ -1,0 +1,945 @@
+[
+  {
+    "original": "Forestry-Mod-1.10.2.jar",
+    "originalSHA256": "72c06970cd469cf8b73ca2f1f73a72aa6fdaaa2a1a80e2b588f2550ceff620d7",
+    "project": "Forestry",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/forestry",
+    "source": "https://github.com/ForestryMC/ForestryMC/tree/dev-1.16.5",
+    "notes": "官方开发分支 6.0.14，ModMaven 发布 SHA-512 已核实。包含养蜂、农场、树木、能源、蝴蝶、邮件等模块的类及配方。不保证所有功能完整。",
+    "status": "downloaded",
+    "file": "forestry-1.16.5-6.0.14.jar",
+    "url": "https://modmaven.dev/net/sengir/forestry/forestry-1.16.5/6.0.14/forestry-1.16.5-6.0.14.jar",
+    "track": "alpha",
+    "size": 7109705,
+    "sha256": "307c01abdce96191b1cb5e3086bdc1ef94310bb75a9f5187d07f3d71e3880a7c",
+    "modIds": [
+      "forestry",
+      "geneticsapi"
+    ],
+    "dependencies": [
+      "geneticsapi 1.0.0",
+      "forge [34.0.0,)",
+      "patchouli [1.16.4-53,)"
+    ],
+    "loader": "[34,)",
+    "date": "2022-07-06",
+    "requiredFiles": [
+      {
+        "file": "Patchouli-1.16.4-53.3.jar",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli/files/3847029",
+        "track": "release",
+        "size": 593352,
+        "sha256": "691b66041157601d1b89e7ff66d1d7ab08b97a3f1163caf600bfaceef5a1cc88",
+        "modIds": [
+          "patchouli"
+        ],
+        "dependencies": [
+          "forge [35.0.0,)"
+        ],
+        "loader": "[35,)",
+        "date": "2022-06-25T02:37:16.993Z"
+      }
+    ],
+    "original_sha256": "72c06970cd469cf8b73ca2f1f73a72aa6fdaaa2a1a80e2b588f2550ceff620d7",
+    "title": "Forestry",
+    "note": "官方开发分支 6.0.14，ModMaven 发布 SHA-512 已核实。包含养蜂、农场、树木、能源、蝴蝶、邮件等模块的类及配方。不保证所有功能完整。",
+    "files": [
+      {
+        "file": "forestry-1.16.5-6.0.14.jar",
+        "sha256": "307c01abdce96191b1cb5e3086bdc1ef94310bb75a9f5187d07f3d71e3880a7c",
+        "url": "https://modmaven.dev/net/sengir/forestry/forestry-1.16.5/6.0.14/forestry-1.16.5-6.0.14.jar",
+        "release": "alpha",
+        "published": "2022-07-06",
+        "target": "1.16.5"
+      },
+      {
+        "file": "Patchouli-1.16.4-53.3.jar",
+        "sha256": "691b66041157601d1b89e7ff66d1d7ab08b97a3f1163caf600bfaceef5a1cc88",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli/files/3847029",
+        "release": "release",
+        "published": "2022-06-25T02:37:16.993Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Frankenstein-Items-Mod-1.10.2.jar",
+    "originalSHA256": "a54310d66747e3be022e8e15333216beaceaead916fc28b68cc8a5af167f711a",
+    "project": "Frankenstein Items",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/frankenstein-items",
+    "source": null,
+    "notes": "260 件混合工具，配方按材料原顺序排列。镐头严格区分左右顺序，避免镜像配方互相覆盖。使用独立标签页与注册名。",
+    "status": "local_port",
+    "file": "jurassic_tools-1.16.5-1.0.0.jar",
+    "sha256": "820f76b1592b0398e2bd95f74bb7e21a119a8d83ed93b924473d883412cafb1b",
+    "portSource": "ports/src/jurassic/tools",
+    "originalNotes": "bowtieler 的 Frankenstein Items 未列 1.16.5，原包元数据误写 Example Mod，已按类名 com.shirtandtieler.frankenitems 核实身份。",
+    "modIds": [
+      "jurassic_tools"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "a54310d66747e3be022e8e15333216beaceaead916fc28b68cc8a5af167f711a",
+    "title": "Frankenstein Items",
+    "note": "260 件混合工具，配方按材料原顺序排列。镐头严格区分左右顺序，避免镜像配方互相覆盖。使用独立标签页与注册名。",
+    "files": [
+      {
+        "file": "jurassic_tools-1.16.5-1.0.0.jar",
+        "sha256": "820f76b1592b0398e2bd95f74bb7e21a119a8d83ed93b924473d883412cafb1b",
+        "url": "ports/src/jurassic/tools",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Gendustry-Mod-1.10.2.jar",
+    "originalSHA256": "1bd10d63c69c20444e5a2aa702f90c323b44532033e5fe0ce7e9214381a0a6bc",
+    "project": "Gendustry",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/gendustry",
+    "source": "https://github.com/bdew-minecraft/gendustry",
+    "notes": "原作者 bdew 的公开发行止于 1.12.2。需要适配 Forestry 6、BdLib 和新版注册机制。",
+    "status": "pending",
+    "original_sha256": "1bd10d63c69c20444e5a2aa702f90c323b44532033e5fe0ce7e9214381a0a6bc",
+    "title": "Gendustry",
+    "note": "原作者 bdew 的公开发行止于 1.12.2。需要适配 Forestry 6、BdLib 和新版注册机制。",
+    "files": []
+  },
+  {
+    "original": "Gods-Weapons-Mod-1.10.2.jar",
+    "originalSHA256": "9e5452b2e2284fb8d1ab84b2c86fc6a3e2eac4433e52de9ad65067b4c22bf266",
+    "project": "gods-weapons",
+    "projectURL": null,
+    "source": null,
+    "notes": "保留 godweapons 注册名，暗钢矿生成、合成和冶炼、19 页配方书、武器/戒指/护甲效果。风暴锤瞄准方块右键召雷。夜视持续时间略加长以免闪烁，矿脉按生物群系生成。",
+    "status": "local_port",
+    "file": "jurassic_gods-1.16.5-1.0.0.jar",
+    "sha256": "27f09003021c0d0cd2aacb855593f7f0cbc8e630a6194ad464eb67b4c5978d02",
+    "portSource": "ports/src/jurassic/gods",
+    "originalNotes": "原作者 NuclearHexagon 的 godweapons 未找到可核验的 1.16.5 发行文件。避免误用同名武器模组。",
+    "modIds": [
+      "godweapons"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "9e5452b2e2284fb8d1ab84b2c86fc6a3e2eac4433e52de9ad65067b4c22bf266",
+    "title": "gods-weapons",
+    "note": "保留 godweapons 注册名，暗钢矿生成、合成和冶炼、19 页配方书、武器/戒指/护甲效果。风暴锤瞄准方块右键召雷。夜视持续时间略加长以免闪烁，矿脉按生物群系生成。",
+    "files": [
+      {
+        "file": "jurassic_gods-1.16.5-1.0.0.jar",
+        "sha256": "27f09003021c0d0cd2aacb855593f7f0cbc8e630a6194ad464eb67b4c5978d02",
+        "url": "ports/src/jurassic/gods",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Graves-Mod-1.10.2.jar",
+    "originalSHA256": "af8300bc27478f04a4d7372a74cfb90e8a90723307a344ca6bfab415ae7ede33",
+    "project": "Graves",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/graves",
+    "source": "https://github.com/FireBall1725/Graves",
+    "notes": "FireBall1725 和 FusionLord 的 Graves 无 1.16.5 文件。与另一个 GraveStone Mod 是两个不同项目。",
+    "status": "pending",
+    "original_sha256": "af8300bc27478f04a4d7372a74cfb90e8a90723307a344ca6bfab415ae7ede33",
+    "title": "Graves",
+    "note": "FireBall1725 和 FusionLord 的 Graves 无 1.16.5 文件。与另一个 GraveStone Mod 是两个不同项目。",
+    "files": []
+  },
+  {
+    "original": "Gravestone-mod-by-euhdawson-1.10.2.jar",
+    "originalSHA256": "0f95c993c6306cacc7b253945880310217db44b064674749310a6b0b883d2f41",
+    "project": "GraveStone Mod",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "gravestone-1.16.5-1.0.7.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod/files/3447911",
+    "track": "beta",
+    "size": 234509,
+    "sha256": "96fcf52b4931a9b7dffe21683ad6ad7598fe39497e2af478b4a2492a5ebbba0a",
+    "modIds": [
+      "gravestone"
+    ],
+    "dependencies": [
+      "forge [36,)",
+      "minecraft [1.16.5]"
+    ],
+    "loader": "[36,)",
+    "date": "2021-09-03T09:31:08.84Z",
+    "original_sha256": "0f95c993c6306cacc7b253945880310217db44b064674749310a6b0b883d2f41",
+    "title": "GraveStone Mod",
+    "note": "",
+    "files": [
+      {
+        "file": "gravestone-1.16.5-1.0.7.jar",
+        "sha256": "96fcf52b4931a9b7dffe21683ad6ad7598fe39497e2af478b4a2492a5ebbba0a",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod/files/3447911",
+        "release": "beta",
+        "published": "2021-09-03T09:31:08.84Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Harvester-Scythe-Mod-1.10.2.jar",
+    "originalSHA256": "22391f793d9c12db2cae2914ac41ed6fa3e5ddbaeeafea785ab3d728a531a616",
+    "project": "Harvester Scythe",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/harvester-scythe",
+    "source": null,
+    "notes": "右键收割并补种 3×3 成熟作物，1000 耐久。限制为 CropsBlock，避免误破坏其他可生长方块。",
+    "status": "local_port",
+    "file": "jurassic_field-1.16.5-1.0.0.jar",
+    "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+    "portSource": "ports/src/jurassic/field",
+    "originalNotes": "原版最高 1.10.2，原包所列源码链接已失效。按本地字节码及资源迁移。",
+    "modIds": [
+      "jurassic_field"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "22391f793d9c12db2cae2914ac41ed6fa3e5ddbaeeafea785ab3d728a531a616",
+    "title": "Harvester Scythe",
+    "note": "右键收割并补种 3×3 成熟作物，1000 耐久。限制为 CropsBlock，避免误破坏其他可生长方块。",
+    "files": [
+      {
+        "file": "jurassic_field-1.16.5-1.0.0.jar",
+        "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+        "url": "ports/src/jurassic/field",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Immersive-Craft-Mod-1.10.2.jar",
+    "originalSHA256": "0969ae26b0543a8b07a28d368e5189774769054ba2a7fe41991ecc75876f7cab",
+    "project": "Immersive Craft",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/immersive-craft",
+    "source": "https://github.com/McJtyMods/ImmersiveCraft",
+    "notes": "原作者 McJty 的 1.12 分支之后未列 1.16.5。",
+    "status": "pending",
+    "original_sha256": "0969ae26b0543a8b07a28d368e5189774769054ba2a7fe41991ecc75876f7cab",
+    "title": "Immersive Craft",
+    "note": "原作者 McJty 的 1.12 分支之后未列 1.16.5。",
+    "files": []
+  },
+  {
+    "original": "InventoryTweaks-1.61-58.jar",
+    "originalSHA256": "3bbb656eb87e04794eafaf2817b68cd619c288c1a889ffeb93e8ce34b36ac430",
+    "project": "Inventory Tweaks [1.12 only] ",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks",
+    "source": "https://github.com/Inventory-Tweaks/inventory-tweaks",
+    "notes": "原项目仅到 1.12.x。第三方 Inventory Tweaks Renewed 为重制，并未声明可移植旧排序规则。",
+    "status": "pending",
+    "original_sha256": "3bbb656eb87e04794eafaf2817b68cd619c288c1a889ffeb93e8ce34b36ac430",
+    "title": "Inventory Tweaks [1.12 only] ",
+    "note": "原项目仅到 1.12.x。第三方 Inventory Tweaks Renewed 为重制，并未声明可移植旧排序规则。",
+    "files": []
+  },
+  {
+    "original": "JourneyMap-Mod-1.10.2-Unlimited.jar",
+    "originalSHA256": "e1a6fcf52a67296fa35452bce97918d11a171d556b6b4c5a8a241974970ec398",
+    "project": "JourneyMap",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/journeymap",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "journeymap-forge-1.16.5-6.0.11.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/10140826",
+    "track": "release",
+    "size": 4429333,
+    "sha256": "83748c87d03ce3a2e8a4788eda95b54d8798f01dc36725245e1c95fceb203fa3",
+    "modIds": [
+      "journeymap",
+      "journeymap_api"
+    ],
+    "dependencies": [
+      "forge [36,)",
+      "commonnetworking [1.0.5,)"
+    ],
+    "loader": "[36,)",
+    "date": "2026-12-08T17:21:14.367Z",
+    "requiredFiles": [
+      {
+        "file": "common-networking-forge-1.0.6-1.16.5.jar",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/common-network/files/8375410",
+        "track": "release",
+        "size": 21176,
+        "sha256": "58abfb5d53eff96c7b7270d073771128fa3e3d2e575cd56cbc9cf203026d7645",
+        "modIds": [
+          "commonnetworking"
+        ],
+        "dependencies": [
+          "forge [36,)",
+          "minecraft [1.16.5,)"
+        ],
+        "loader": "[36,)",
+        "date": "2026-07-05T14:33:24.487Z"
+      }
+    ],
+    "original_sha256": "e1a6fcf52a67296fa35452bce97918d11a171d556b6b4c5a8a241974970ec398",
+    "title": "JourneyMap",
+    "note": "",
+    "files": [
+      {
+        "file": "journeymap-forge-1.16.5-6.0.11.jar",
+        "sha256": "83748c87d03ce3a2e8a4788eda95b54d8798f01dc36725245e1c95fceb203fa3",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/10140826",
+        "release": "release",
+        "published": "2026-12-08T17:21:14.367Z",
+        "target": "1.16.5"
+      },
+      {
+        "file": "common-networking-forge-1.0.6-1.16.5.jar",
+        "sha256": "58abfb5d53eff96c7b7270d073771128fa3e3d2e575cd56cbc9cf203026d7645",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/common-network/files/8375410",
+        "release": "release",
+        "published": "2026-07-05T14:33:24.487Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Just-Enough-Items-Mod-1.10.2.jar",
+    "originalSHA256": "7eade65bb974fc11ba0b23a7613f9a4e52034372387529dd876bbc558ae824ad",
+    "project": "Just Enough Items (JEI)",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/jei",
+    "source": null,
+    "notes": "CurseForge 1.16.5 最新正式版 7.8.1.1018，Modrinth 有 7.8.1.1019 测试版。",
+    "status": "downloaded",
+    "file": "jei-1.16.5-7.8.1.1018.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/8526964",
+    "track": "release",
+    "size": 820970,
+    "sha256": "aae37e2192a635edc44c49721d3622b973a109e80deefd3fe60c0b2990ddd1e2",
+    "modIds": [
+      "jei"
+    ],
+    "dependencies": [
+      "forge [34.0.3,)",
+      "minecraft [1.16.2, 1.17)"
+    ],
+    "loader": "[34,)",
+    "date": "2026-07-28T14:00:34.677Z",
+    "original_sha256": "7eade65bb974fc11ba0b23a7613f9a4e52034372387529dd876bbc558ae824ad",
+    "title": "Just Enough Items (JEI)",
+    "note": "CurseForge 1.16.5 最新正式版 7.8.1.1018，Modrinth 有 7.8.1.1019 测试版。",
+    "files": [
+      {
+        "file": "jei-1.16.5-7.8.1.1018.jar",
+        "sha256": "aae37e2192a635edc44c49721d3622b973a109e80deefd3fe60c0b2990ddd1e2",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/8526964",
+        "release": "release",
+        "published": "2026-07-28T14:00:34.677Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "MalisisCore-1.10.2.jar",
+    "originalSHA256": "53c690cfe9985a93cd75c1c92f7700123259849b841e007f6e0574763104e6ef",
+    "project": "MalisisCore",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/malisiscore",
+    "source": "https://github.com/Ordinastie/MalisisCore",
+    "notes": "原版 MalisisCore 仅到 1.12.2，当前已下载的升级包没有声明依赖该库。",
+    "status": "pending",
+    "original_sha256": "53c690cfe9985a93cd75c1c92f7700123259849b841e007f6e0574763104e6ef",
+    "title": "MalisisCore",
+    "note": "原版 MalisisCore 仅到 1.12.2，当前已下载的升级包没有声明依赖该库。",
+    "files": []
+  },
+  {
+    "original": "Mantle-Mod-1.10.2.jar",
+    "originalSHA256": "6a5e905a9ff4c7d490a43492081cdd40b9d3e96bfb82a2f20024e60291968dfe",
+    "project": "Mantle",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/mantle",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "Mantle-1.16.5-1.6.157.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mantle/files/3631982",
+    "track": "release",
+    "size": 806737,
+    "sha256": "74fd7d71e4384d26b1e3f4f10088f52574a2937c5901c9ad57b0884ea88965ef",
+    "modIds": [
+      "mantle"
+    ],
+    "dependencies": [
+      "forge [36.1.1,)",
+      "minecraft [1.16.5,1.17)"
+    ],
+    "loader": "[33.0,)",
+    "date": "2022-01-31T18:33:36Z",
+    "original_sha256": "6a5e905a9ff4c7d490a43492081cdd40b9d3e96bfb82a2f20024e60291968dfe",
+    "title": "Mantle",
+    "note": "",
+    "files": [
+      {
+        "file": "Mantle-1.16.5-1.6.157.jar",
+        "sha256": "74fd7d71e4384d26b1e3f4f10088f52574a2937c5901c9ad57b0884ea88965ef",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/mantle/files/3631982",
+        "release": "release",
+        "published": "2022-01-31T18:33:36Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "minecreed-1.9-MC-1.10.jar",
+    "originalSHA256": "eb306b945268986e7c6403f838aeb906febaad822efaeeb9ad39e1cee1161921",
+    "project": "minecreed",
+    "projectURL": null,
+    "source": null,
+    "notes": "32 件护甲和武器系物品。袖剑右键切换，袖枪、钩刃和幻影剑潜行右键切换。远程武器需配套弹药。投射物使用 1.16.5 原版渲染和物品外观，旧方块测试物未部署。",
+    "status": "local_port",
+    "file": "jurassic_creed-1.16.5-1.0.0.jar",
+    "sha256": "8c300511ff691f20a40b5c336b7c8f7fee8d5690e22c6f5602dd06093baf707f",
+    "portSource": "ports/src/jurassic/creed",
+    "originalNotes": "未找到 castielq 的 MineCreed 1.16.5。MableToast 的 Mine Creed 为其他项目。",
+    "modIds": [
+      "minecreed"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "eb306b945268986e7c6403f838aeb906febaad822efaeeb9ad39e1cee1161921",
+    "title": "minecreed",
+    "note": "32 件护甲和武器系物品。袖剑右键切换，袖枪、钩刃和幻影剑潜行右键切换。远程武器需配套弹药。投射物使用 1.16.5 原版渲染和物品外观，旧方块测试物未部署。",
+    "files": [
+      {
+        "file": "jurassic_creed-1.16.5-1.0.0.jar",
+        "sha256": "8c300511ff691f20a40b5c336b7c8f7fee8d5690e22c6f5602dd06093baf707f",
+        "url": "ports/src/jurassic/creed",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "MineMenu-Mod-1.10.2.jar",
+    "originalSHA256": "094cf50132395e8aee9d5bcfcab28796391ff27f4a30304d327489a3cbf25c4e",
+    "project": "MineMenu",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/minemenu",
+    "source": null,
+    "notes": "文件名含 1.16.4，发布标签明确包括 1.16.5。",
+    "status": "downloaded",
+    "file": "MineMenu-1.16.4-1.8.7.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/minemenu/files/3111823",
+    "track": "release",
+    "size": 238769,
+    "sha256": "4387070b9f945520146e9416fa4601e2faaea2bdeab8c6529478b37e7eae2ff4",
+    "modIds": [
+      "minemenu"
+    ],
+    "dependencies": [
+      "forge [32,)"
+    ],
+    "loader": "[32,)",
+    "date": "2020-11-14T22:11:43.213Z",
+    "original_sha256": "094cf50132395e8aee9d5bcfcab28796391ff27f4a30304d327489a3cbf25c4e",
+    "title": "MineMenu",
+    "note": "文件名含 1.16.4，发布标签明确包括 1.16.5。",
+    "files": [
+      {
+        "file": "MineMenu-1.16.4-1.8.7.jar",
+        "sha256": "4387070b9f945520146e9416fa4601e2faaea2bdeab8c6529478b37e7eae2ff4",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/minemenu/files/3111823",
+        "release": "release",
+        "published": "2020-11-14T22:11:43.213Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "placeableitems-1.10.2.jar",
+    "originalSHA256": "b79c1c844502ea3242c05035eadfcb52e820432103745bb9f92a1ddeddecbc2a",
+    "project": "Placeable Items",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/placeable-items",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "placeableitems-4.5.1.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/placeable-items/files/3777809",
+    "track": "release",
+    "size": 544443,
+    "sha256": "81ff03dee872fe6f2636c9d21d924f0e0f8cb097472f79fc717af36a6aa5542c",
+    "modIds": [
+      "placeableitems"
+    ],
+    "dependencies": [
+      "forge [36,)"
+    ],
+    "loader": "[36,)",
+    "date": "2022-05-02T20:32:31.977Z",
+    "original_sha256": "b79c1c844502ea3242c05035eadfcb52e820432103745bb9f92a1ddeddecbc2a",
+    "title": "Placeable Items",
+    "note": "",
+    "files": [
+      {
+        "file": "placeableitems-4.5.1.jar",
+        "sha256": "81ff03dee872fe6f2636c9d21d924f0e0f8cb097472f79fc717af36a6aa5542c",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/placeable-items/files/3777809",
+        "release": "release",
+        "published": "2022-05-02T20:32:31.977Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Prefab-Mod-1.10.2.jar",
+    "originalSHA256": "7e68b144effc48f496661f438ba76cf8b22ecf45b62cb5432b43fe687b27b452",
+    "project": "Prefab",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/prefab",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "prefab-1.6.5.17.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/prefab/files/8612310",
+    "track": "release",
+    "size": 8862378,
+    "sha256": "5f46285ea452b58c2d09e37a00ef4031f8e43c65e436655bc56e1cf42b38f675",
+    "modIds": [
+      "prefab"
+    ],
+    "dependencies": [
+      "forge [36,)",
+      "minecraft [1.16.5,1.17)"
+    ],
+    "loader": "[36,)",
+    "date": "2026-08-09T21:47:24.25Z",
+    "original_sha256": "7e68b144effc48f496661f438ba76cf8b22ecf45b62cb5432b43fe687b27b452",
+    "title": "Prefab",
+    "note": "",
+    "files": [
+      {
+        "file": "prefab-1.6.5.17.jar",
+        "sha256": "5f46285ea452b58c2d09e37a00ef4031f8e43c65e436655bc56e1cf42b38f675",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/prefab/files/8612310",
+        "release": "release",
+        "published": "2026-08-09T21:47:24.25Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "recycler-1.3.1-1.9.4.jar",
+    "originalSHA256": "e4da631ebca71782b4e840476e5643ecf302548a642ce1a5d9d5b07034788fbf",
+    "project": "Corail Recycler",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/corail-recycler",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "corail_recycler-1.16.5-5.2.1.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corail-recycler/files/4686995",
+    "track": "release",
+    "size": 234872,
+    "sha256": "3eb3bf6fb530d7d30a4cbb3b2a53b5db79c7a4e0cac166d5d6fbb1e1b23fcb71",
+    "modIds": [
+      "corail_recycler"
+    ],
+    "dependencies": [
+      "forge [36.0.21,37)",
+      "minecraft [1.16.5,1.17)"
+    ],
+    "loader": "[36,37)",
+    "date": "2023-08-07T14:56:20.833Z",
+    "original_sha256": "e4da631ebca71782b4e840476e5643ecf302548a642ce1a5d9d5b07034788fbf",
+    "title": "Corail Recycler",
+    "note": "",
+    "files": [
+      {
+        "file": "corail_recycler-1.16.5-5.2.1.jar",
+        "sha256": "3eb3bf6fb530d7d30a4cbb3b2a53b5db79c7a4e0cac166d5d6fbb1e1b23fcb71",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/corail-recycler/files/4686995",
+        "release": "release",
+        "published": "2023-08-07T14:56:20.833Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "SeedDrop-1.0.0-1.10.2.jar",
+    "originalSHA256": "639d298730538e55d33dd6eac17b4fc65b3d6f95db602493a751706e6a1e1e87",
+    "project": "Seed Drop",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/seed-drop",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "Seed Drop-1.16.5-2.1.3.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/seed-drop/files/3543100",
+    "track": "release",
+    "size": 28335,
+    "sha256": "5d771fc4073831c5f4bc1d6810f3077d23bca823b3d751ab5a3f9baafed432bb",
+    "modIds": [
+      "seeddrop"
+    ],
+    "dependencies": [
+      "minecraft [1.16.1,1.17)"
+    ],
+    "loader": "[32,)",
+    "date": "2021-12-01T02:36:42.3Z",
+    "original_sha256": "639d298730538e55d33dd6eac17b4fc65b3d6f95db602493a751706e6a1e1e87",
+    "title": "Seed Drop",
+    "note": "",
+    "files": [
+      {
+        "file": "Seed Drop-1.16.5-2.1.3.jar",
+        "sha256": "5d771fc4073831c5f4bc1d6810f3077d23bca823b3d751ab5a3f9baafed432bb",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/seed-drop/files/3543100",
+        "release": "release",
+        "published": "2021-12-01T02:36:42.3Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Similsax-Transtructors-Mod-1.10.2.jar",
+    "originalSHA256": "7c45fea1a980eb543c079a5ca6c0a1ee551bab838fcdcec8992ced676ddf2806",
+    "project": "Similsax Transtructors  - Builder's Wands",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/similsax-transtructors",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "similsaxtranstructors-1.16.5-1.0.22.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/similsax-transtructors/files/3454516",
+    "track": "release",
+    "size": 26649,
+    "sha256": "6edc19f23ffa87cd7921e7e6d280a7abad05750068fa5524bc8d15534f4f7760",
+    "modIds": [
+      "similsaxtranstructors"
+    ],
+    "dependencies": [
+      "forge [36,)",
+      "minecraft [1.16.5,]"
+    ],
+    "loader": "[36,)",
+    "date": "2021-09-09T06:19:13.383Z",
+    "original_sha256": "7c45fea1a980eb543c079a5ca6c0a1ee551bab838fcdcec8992ced676ddf2806",
+    "title": "Similsax Transtructors  - Builder's Wands",
+    "note": "",
+    "files": [
+      {
+        "file": "similsaxtranstructors-1.16.5-1.0.22.jar",
+        "sha256": "6edc19f23ffa87cd7921e7e6d280a7abad05750068fa5524bc8d15534f4f7760",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/similsax-transtructors/files/3454516",
+        "release": "release",
+        "published": "2021-09-09T06:19:13.383Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Sonar-Core-1.10.2.jar",
+    "originalSHA256": "578aa44434f647e7bae287e9776ceb9535018008d7c1486fd6389ed1e9c35fef",
+    "project": "Sonar Core",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/sonar-core",
+    "source": "https://github.com/SonarSonic/Sonar-Core",
+    "notes": "原版 Sonar Core 发布到 1.12.2，当前已下载的升级包没有声明依赖该库。",
+    "status": "pending",
+    "original_sha256": "578aa44434f647e7bae287e9776ceb9535018008d7c1486fd6389ed1e9c35fef",
+    "title": "Sonar Core",
+    "note": "原版 Sonar Core 发布到 1.12.2，当前已下载的升级包没有声明依赖该库。",
+    "files": []
+  },
+  {
+    "original": "TConstruct-Mod-1.10.2.jar",
+    "originalSHA256": "6cb8c0b9b64f9a29940e3707d2a2cb1182007f6a20599d0f0ad45893c2365208",
+    "project": "Tinkers Construct",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "TConstruct-1.16.5-3.3.4.335.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/3695126",
+    "track": "release",
+    "size": 10927812,
+    "sha256": "a2a15f193f73b9e9418f18a3c99f31644c6ac61d9bf8119d17013c6b46fa0ac7",
+    "modIds": [
+      "tconstruct"
+    ],
+    "dependencies": [
+      "forge [36.2.4,)",
+      "minecraft [1.16.5,1.17)",
+      "mantle [1.6.152,)"
+    ],
+    "loader": "[33.0,)",
+    "date": "2022-03-16T05:35:26.06Z",
+    "original_sha256": "6cb8c0b9b64f9a29940e3707d2a2cb1182007f6a20599d0f0ad45893c2365208",
+    "title": "Tinkers Construct",
+    "note": "",
+    "files": [
+      {
+        "file": "TConstruct-1.16.5-3.3.4.335.jar",
+        "sha256": "a2a15f193f73b9e9418f18a3c99f31644c6ac61d9bf8119d17013c6b46fa0ac7",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/3695126",
+        "release": "release",
+        "published": "2022-03-16T05:35:26.06Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "The-Spice-Of-Life-Mod-1.10.2.jar",
+    "originalSHA256": "e6f336150dee78abe55c34ec05cd9cae9edb90d1b81cf7579b4159548df9ae11",
+    "project": "The Spice of Life",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/the-spice-of-life",
+    "source": "https://github.com/squeek502/SpiceOfLife",
+    "notes": "6 餐保护，记录最近 12 餐，沿用原包食物衰减与进食时间公式。食物日记右键在聊天栏显示记录。午餐袋/盒潜行右键切换开合，合上时右键存取，打开时右键进食。旧分页界面、分组配置、命令和开放容器模型未迁移。",
+    "status": "local_port",
+    "file": "jurassic_diet-1.16.5-1.0.0.jar",
+    "sha256": "eaaa4121d4c0eb0ab57a7262ccefbd00902766d3cbd898cfc2435503e1e7d4e7",
+    "portSource": "ports/src/jurassic/diet",
+    "originalNotes": "原版止于 1.12.2，AppleCore 也需迁移。Carrot Edition、Potato Edition 公式不同。",
+    "modIds": [
+      "jurassic_diet"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "e6f336150dee78abe55c34ec05cd9cae9edb90d1b81cf7579b4159548df9ae11",
+    "title": "The Spice of Life",
+    "note": "6 餐保护，记录最近 12 餐，沿用原包食物衰减与进食时间公式。食物日记右键在聊天栏显示记录。午餐袋/盒潜行右键切换开合，合上时右键存取，打开时右键进食。旧分页界面、分组配置、命令和开放容器模型未迁移。",
+    "files": [
+      {
+        "file": "jurassic_diet-1.16.5-1.0.0.jar",
+        "sha256": "eaaa4121d4c0eb0ab57a7262ccefbd00902766d3cbd898cfc2435503e1e7d4e7",
+        "url": "ports/src/jurassic/diet",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "torcharrows-1.10.2-1.jar",
+    "originalSHA256": "1cd937e820ae63eec6e535d4801eb3e8ceca37c2812072c54bf4ad1bde314924",
+    "project": "Torch Arrows",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/torch-arrows",
+    "source": "https://github.com/ToroCraft/TorchArrows",
+    "notes": "用弓发射火把箭，命中墙面或上表面放置，不能放置时掉落火把。使用原版飞箭渲染及服务器命中事件，不破坏其他方块。",
+    "status": "local_port",
+    "file": "jurassic_field-1.16.5-1.0.0.jar",
+    "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+    "portSource": "ports/src/jurassic/field",
+    "originalNotes": "ToroCraft 原版最高为 1.12.1，原包 mcmod.info 误写 Torocraft Modpack，以类 net.torocraft.torcharrowsmod 确认。",
+    "modIds": [
+      "jurassic_field"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "1cd937e820ae63eec6e535d4801eb3e8ceca37c2812072c54bf4ad1bde314924",
+    "title": "Torch Arrows",
+    "note": "用弓发射火把箭，命中墙面或上表面放置，不能放置时掉落火把。使用原版飞箭渲染及服务器命中事件，不破坏其他方块。",
+    "files": [
+      {
+        "file": "jurassic_field-1.16.5-1.0.0.jar",
+        "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+        "url": "ports/src/jurassic/field",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "Totemic-Mod-1.10.2.jar",
+    "originalSHA256": "55e9fe28c7a4f81ac1a2e051c6deaee4bc9754857303ba7c1031f94981a9aff6",
+    "project": "Totemic",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/totemic",
+    "source": null,
+    "notes": "原作者发行版本跳过 1.16.5。",
+    "status": "pending",
+    "original_sha256": "55e9fe28c7a4f81ac1a2e051c6deaee4bc9754857303ba7c1031f94981a9aff6",
+    "title": "Totemic",
+    "note": "原作者发行版本跳过 1.16.5。",
+    "files": []
+  },
+  {
+    "original": "ToughAsNails-1.9.4-1.0.11.jar",
+    "originalSHA256": "99ae72a71adcf8596ceee642963d116501992463b67968c8be2a467d07c71265",
+    "project": "Tough As Nails",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/tough-as-nails",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "ToughAsNails-1.16.5-4.1.0.9-universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tough-as-nails/files/3430873",
+    "track": "beta",
+    "size": 136265,
+    "sha256": "662b82191af2d27a4e1019b878ccc6d016b606fc7b8a1d7018d67bc77eff691a",
+    "modIds": [
+      "toughasnails"
+    ],
+    "dependencies": [
+      "forge [24,)"
+    ],
+    "loader": "[24,)",
+    "date": "2021-08-18T23:24:14.59Z",
+    "original_sha256": "99ae72a71adcf8596ceee642963d116501992463b67968c8be2a467d07c71265",
+    "title": "Tough As Nails",
+    "note": "",
+    "files": [
+      {
+        "file": "ToughAsNails-1.16.5-4.1.0.9-universal.jar",
+        "sha256": "662b82191af2d27a4e1019b878ccc6d016b606fc7b8a1d7018d67bc77eff691a",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/tough-as-nails/files/3430873",
+        "release": "beta",
+        "published": "2021-08-18T23:24:14.59Z",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "TwinTails-Mod-1.10.2.jar",
+    "originalSHA256": "1f16997633b53d30669a529f2d4471291f5f469063857f71873d268a62e3a3d0",
+    "project": "TwinTails",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/twintails",
+    "source": "https://github.com/hea3ven/TwinTails",
+    "notes": "头部穿戴 8 款发圈，用染料换色，增益按钮改为配置项 TwinTailsEffects，按旧包默认关闭。沿用原 OBJ 网格和装备贴图。",
+    "status": "local_port",
+    "file": "jurassic_ribbons-1.16.5-1.0.0.jar",
+    "sha256": "414437f7cf092e8770cbac2efb2a634aa91ed08ea8c40f36e15efb02032e448c",
+    "portSource": "ports/src/jurassic/ribbons",
+    "originalNotes": "原版最高 1.10.x。",
+    "modIds": [
+      "jurassic_ribbons"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "1f16997633b53d30669a529f2d4471291f5f469063857f71873d268a62e3a3d0",
+    "title": "TwinTails",
+    "note": "头部穿戴 8 款发圈，用染料换色，增益按钮改为配置项 TwinTailsEffects，按旧包默认关闭。沿用原 OBJ 网格和装备贴图。",
+    "files": [
+      {
+        "file": "jurassic_ribbons-1.16.5-1.0.0.jar",
+        "sha256": "414437f7cf092e8770cbac2efb2a634aa91ed08ea8c40f36e15efb02032e448c",
+        "url": "ports/src/jurassic/ribbons",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "VeinMiner-0.34.1-1.9r571+73be663.jar",
+    "originalSHA256": "768d6883c2c20400d0f5c394f1b892a4013d29b2d0943d19244ac2e8d6b04ff7",
+    "project": "VeinMiner",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/veinminer",
+    "source": "https://github.com/portablejim/VeinMiner",
+    "notes": "生存模式按住重音键（Tab 上方）挖掘。限定 26 邻域、半径 20、总数 101、每刻 10 格。按 1.16.5 标签迁移工具/方块许可，未迁移旧命令和设置界面。",
+    "status": "local_port",
+    "file": "jurassic_field-1.16.5-1.0.0.jar",
+    "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+    "portSource": "ports/src/jurassic/field",
+    "originalNotes": "原作者 Portablejim 的 VeinMiner 仅到 1.12。需移植按键、连锁队列及工具白名单。",
+    "modIds": [
+      "jurassic_field"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "768d6883c2c20400d0f5c394f1b892a4013d29b2d0943d19244ac2e8d6b04ff7",
+    "title": "VeinMiner",
+    "note": "生存模式按住重音键（Tab 上方）挖掘。限定 26 邻域、半径 20、总数 101、每刻 10 格。按 1.16.5 标签迁移工具/方块许可，未迁移旧命令和设置界面。",
+    "files": [
+      {
+        "file": "jurassic_field-1.16.5-1.0.0.jar",
+        "sha256": "0c2429a02a619bc79e3fb18c00bf31a6d2c43b7e9f4df8202d6d13aeae3be0e5",
+        "url": "ports/src/jurassic/field",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "ViesCraft-0.2.9b-mc1.10.2.jar",
+    "originalSHA256": "ed9d49e9d0ad1123d720d6823f3b11068ca8ec725b684877b6603da6bc7f0b16",
+    "project": "ViesCraft Machines",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/viescraft-airships",
+    "source": null,
+    "notes": "潜行右键投出飞艇，右键登艇，用 WASD、空格和 X 飞行，潜行离艇。保留四条配方、四项进度、41 段原模型和螺旋桨动画。服务端同步，单人驾驶，落水损毁不破坏地形。",
+    "status": "local_port",
+    "file": "jurassic_flight-1.16.5-1.0.0.jar",
+    "sha256": "e039db3f51216c94a66b170933e14e58a3d70b27dc84a3fa60acf04fa167b634",
+    "portSource": "ports/src/jurassic/flight",
+    "originalNotes": "Vies 的 ViesCraft 在 1.12.2 后直接进入 1.18.2，未列 1.16.5。",
+    "modIds": [
+      "vc"
+    ],
+    "dependencies": [
+      "forge [36.2.0,37)",
+      "minecraft [1.16.5]"
+    ],
+    "original_sha256": "ed9d49e9d0ad1123d720d6823f3b11068ca8ec725b684877b6603da6bc7f0b16",
+    "title": "ViesCraft Machines",
+    "note": "潜行右键投出飞艇，右键登艇，用 WASD、空格和 X 飞行，潜行离艇。保留四条配方、四项进度、41 段原模型和螺旋桨动画。服务端同步，单人驾驶，落水损毁不破坏地形。",
+    "files": [
+      {
+        "file": "jurassic_flight-1.16.5-1.0.0.jar",
+        "sha256": "e039db3f51216c94a66b170933e14e58a3d70b27dc84a3fa60acf04fa167b634",
+        "url": "ports/src/jurassic/flight",
+        "release": "local",
+        "published": "2026-12-18",
+        "target": "1.16.5"
+      }
+    ]
+  },
+  {
+    "original": "WTS-1.0.0.jar",
+    "originalSHA256": "7e510fc1ddada4ef31ae4825f0f1b9a53fb29ea0c750a17b2119f23420d97e20",
+    "project": "What's That Slot?",
+    "projectURL": "https://www.curseforge.com/minecraft/mc-mods/whats-that-slot",
+    "source": null,
+    "notes": "",
+    "status": "downloaded",
+    "file": "whats-that-slot-forge-1.2.2+1.16.5.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/whats-that-slot/files/3609611",
+    "track": "beta",
+    "size": 61501,
+    "sha256": "8daea0af624c2207728f8b6bc328244a3d139411de165cdfc31ad0f583596e90",
+    "modIds": [
+      "whats_that_slot"
+    ],
+    "dependencies": [
+      "forge [36,)",
+      "minecraft [1.16,)"
+    ],
+    "loader": "[25,)",
+    "date": "2022-01-17T13:19:55.73Z",
+    "original_sha256": "7e510fc1ddada4ef31ae4825f0f1b9a53fb29ea0c750a17b2119f23420d97e20",
+    "title": "What's That Slot?",
+    "note": "",
+    "files": [
+      {
+        "file": "whats-that-slot-forge-1.2.2+1.16.5.jar",
+        "sha256": "8daea0af624c2207728f8b6bc328244a3d139411de165cdfc31ad0f583596e90",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/whats-that-slot/files/3609611",
+        "release": "beta",
+        "published": "2022-01-17T13:19:55.73Z",
+        "target": "1.16.5"
+      }
+    ]
+  }
+]

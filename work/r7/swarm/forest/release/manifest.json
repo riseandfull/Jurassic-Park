@@ -1,0 +1,221 @@
+{
+  "latest": "5c1761e19484-b219fd63583c",
+  "versions": [
+    {
+      "version": "02edafc8e1b1-d1efb504ace8",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "02edafc8e1b1f74166440715e99f4beff37bebe7792793d8737887ac7979b3f8",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "d1efb504ace811f5a726fc076f282afa8ff93755dbec8db002b5c4d57aa36927",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "补邮票木工机原配方和空信封造纸。包括两类矿车、三种容器、温室及饮品。验收新增 FORESTPORT_POST。"
+    },
+    {
+      "version": "1d6a93d00038-056aef37e391",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "1d6a93d0003828d39e64284f5226eed019a65296af985614151034c2c566ec9a",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "056aef37e391d1df1c307612ca9fc3bb76b0758624b0b1a508b9c839d4eeb484",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "恢复林业养蜂商和树艺师及蘑菇农场。联测补原版 AssignProfessionTask 通过实际蜂房和写字台的世界工作点分配职业并核查新手交易，原价格和库存均沿用正式接口。"
+    },
+    {
+      "version": "1d6a93d00038-7a6509e4d660",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "1d6a93d0003828d39e64284f5226eed019a65296af985614151034c2c566ec9a",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "7a6509e4d660666d4c7048fa6d12f31a06c1499470454d929101da227c6d1895",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "恢复林业养蜂商和树艺师职业、蜂房和写字台工作点，保留正式交易生成规则，检查完整职业名、各级报价及物种标签。包含蘑菇农场与隐藏苗。"
+    },
+    {
+      "version": "21b63da0cb55-cd59b2d39cf2",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "21b63da0cb551421d317350b6d6124b0c7cf5d1696ff91eb86c179d7ca59a731",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "cd59b2d39cf24ccba7777832d24f7dd026a1a2f4f21dced0c906aa527f5e7c4f",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "修复正式版四级养蜂商的修道、末地雄蜂报价生成时遗失 Individual 标签。保留原注册工厂定价、入参、数量、次数和经验。验收新增 FORESTPORT_BEEKEEPER 对照正式工厂与真实村民，检查成交、交易列表同步和存档。"
+    },
+    {
+      "version": "246943b93e08-66d104f68e6c",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "246943b93e0816f45519880f377804154c2eac13d3b025c2c9bd4a1003c686e8",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "66d104f68e6c5caee16766dfcac721e6360e658f06f4680a86251e091defb599",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "温室、浸泡器、喷头独立模型与阶梯屋顶。"
+    },
+    {
+      "version": "2913e80f5732-5616f8211eb0",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "2913e80f5732447fbc60c0d6a6c1625f19033017008c2fb037ff900c4962d8cc",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "5616f8211eb07a51235819e07790576d6984119eee53edc23b1a39c559a98d75",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "在背包和温室版基础上恢复七种水果及灰化土装箱。复用正式木箱的模型、右键开箱和 16 个木工机配方。补正式木工机匹配、耗水、空箱、每箱九件与八款内容图层验收。"
+    },
+    {
+      "version": "43b2691018c6-59293d10b58b",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "43b2691018c697fb12fa704e3e3b5bb301c8ef27cfe17d821eaa1e20f56e4e9d",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "59293d10b58bc863c3de07cca83ff3e6cf794f23781f88e20fcf5b06050870bd",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "补回正式农场未登记的红棕蘑菇，支持农用苗、暗处生长与巨蘑连柄采收。新增官方控制器库存、光照、生长和采收及模型验收。"
+    },
+    {
+      "version": "48f72cef0e1d-80763115e0c6",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "48f72cef0e1d70336adfaf4819960bac96a0502239e6b11382059884473fd6b1",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "80763115e0c6437f6e20d95373e1d3915bbd2895623e85ce8176f17d5583acb0",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "沿用旧版隐藏农用蘑菇苗，正式 SHROOM 农场用原版红棕蘑菇种下双阶段幼苗，恢复暗处成长与整株连柄采收。验收控制器库存、光照、生长、采收和四种模型。"
+    },
+    {
+      "version": "5c1761e19484-b219fd63583c",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "5c1761e19484fb168f5df1877843eac31050bc3bbb5a0c7295c4183c6411fc62",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "b219fd63583c5d67cebb90608c9d11da6e77ef92531777048ee686a59d12a499",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "恢复原 PluginLepidopterology 的未交配成蝶与血清无序合成，保留两个亲本完整基因，拒绝杂物、重复配对和类型不匹配。新增两种工作台的正式配方管理器 QA。"
+    },
+    {
+      "version": "6c0774918f4f-52861c30f5a7",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "6c0774918f4f122c6fe71b80ba4ed3edf7d847629283e7eee7481aee65ba6a43",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "52861c30f5a72c36a8d208be876ff62facd8e0d3bfce9a916820a683d9bb64b0",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "补齐七类原料和水、果汁、蜂蜜组合中缺失的十二条生物质配方。实测三台发酵机供电与耗料，移远蘑菇苗强光对照，维持亮度阈值 7。"
+    },
+    {
+      "version": "788f378cada4-d8d8d2191469",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "788f378cada48b8557d6b95265b1e2a56b2c8b2d4184f3c611268701674e00e4",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "d8d8d219146965339191d35b0e0557cf1db53631bc0718563f1fec836e712a85",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "补回 Gendustry 原脚本的基因样本压榨配方和两组各 16 色的可选蜂巢、蜜滴标签，保留既有提取器，新增实机压榨与正式配方接纳断言。"
+    },
+    {
+      "version": "884c7d59afc5-7f24cc69e3e2",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "884c7d59afc5a7f5acafc15ed1902b5f401d2391322eb2dbf294b9e4d81d1603",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "7f24cc69e3e23ab167d4d533b65141bc1839624b3ef47885e02a8224161bb1e0",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "收获巨型蘑菇时过滤 1.16.5 菇盖表的零产出，按上方识别的同色菇盖恢复原版农场菇柄掉落，核每株每块收获数量。"
+    },
+    {
+      "version": "934229492329-5616f8211eb0",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "9342294923299db03e249255602c14eb093b8060355d7d60d95e21c1f8d143be",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "5616f8211eb07a51235819e07790576d6984119eee53edc23b1a39c559a98d75",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "修正八款木箱模型加载路径。含 16 条木工机装拆箱配方、背包收纳、气候权限和真实蜂箱联动。"
+    },
+    {
+      "version": "9b4e0fcc12a0-7d0c398dd57a",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "9b4e0fcc12a051f39f094c255d0d5be17e0dca3f6c1f879f1dbe84d529dcea42",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "7d0c398dd57a0b9e317d1cd77a3538e11848d54ae1639e5e80e7d18f369efbe5",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "恢复果园沿树干和未熟作物寻找高处树冠，沿用正式版采摘，不碰成熟农田和原木。增 FORESTPORT_ORCHARD 树冠采收和保留农田。"
+    },
+    {
+      "version": "bfd2ab687000-b6b5c95aa516",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "bfd2ab687000432828e9eff47e5bfbe3e7b1a39affae4c4ef92d0e777da87542",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "b6b5c95aa516a94ba9fd335d7bf5ccee6380a1a465054e1c4d31fc58ddf43ea8",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "恢复共享、只读、私有三档权限和原图标，允许手持墙块连续放置，统一室内气候基准，新增实际蜂箱、建造及权限测试。"
+    },
+    {
+      "version": "cc457dde88df-5cb6ff0109dd",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "cc457dde88df882fb703a5f39eb594f4a298663c3fdbcf4114c22d0dfe46ed65",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "5cb6ff0109dd1181f8a147f16ba54ae3760f2be7e4e9ab04236046bb7bfcf608",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "增加原包 35 种原木堆、分层炭窑、壤土、灰堆和木炭 24 档，2×2 摆法留给正式版。验收 35 配方、真实混料窑点燃、断开重建、存读、掉落、燃值和客户端模型。保留木箱、背包、气候和权限。"
+    },
+    {
+      "version": "d42ebd04745e-debaf1926e3a",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "d42ebd04745e375f4ea7ee25f4ec6d19d3450c969890040608202fa5007b6f31",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "debaf1926e3afffb49c5ff2af60a156a5bc44fbfae7e13a6223df874f52e1168",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "保留气候、权限和真实蜂箱联测。按原背包配置给挖掘、林务、狩猎和建筑包增加 91 项标签，验收 14 款正式背包容量、过滤、存读与锁定。"
+    },
+    {
+      "version": "f80843520503-a4dc1d3be6fd",
+      "jar": "mods/Jurassic-Forestry-1.16.5-1.0.0.jar",
+      "jar_sha256": "f80843520503972d904344870a3e480d853b975552a65c5c19906f10d1118c21",
+      "qa": "qa/ForestPortChecks.java",
+      "qa_sha256": "a4dc1d3be6fd334fc41103918d1806b64bcd42b7fe21e11eb9cf594e2b1c9cf5",
+      "scenes": [
+        "forestportui1",
+        "forestportui2"
+      ],
+      "说明": "补锡罐、蜂蜡胶囊、耐火胶囊和两种官方蜂箱矿车的配方与验收。"
+    }
+  ]
+}

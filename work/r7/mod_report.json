@@ -1,0 +1,440 @@
+{
+  "候选": "851a2c80f1bbb2a7c641",
+  "实际模组与材质SHA256": "671239ba80a16fa94c41558be0cb74065d68062996e4d845efc8e19ba0467f79",
+  "通过": 0,
+  "总数": 33,
+  "连续重读": [],
+  "专项": [
+    {
+      "组": "labui",
+      "专项": "侏罗纪实验室、JEI 与退料",
+      "状态": "需修复或复核",
+      "当前日志": "run904660095646800.log",
+      "标记": 221,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900159142357900.log",
+      "场景": "labui10"
+    },
+    {
+      "组": "parkui",
+      "专项": "恐龙成长、避险、园区和中文",
+      "状态": "需修复或复核",
+      "当前日志": "run904660095646800.log",
+      "标记": 229,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900159142357900.log",
+      "场景": "parkui8"
+    },
+    {
+      "组": "forestportui",
+      "专项": "林业职业、农场和村民交易",
+      "状态": "需修复或复核",
+      "当前日志": "run904074475163300.log",
+      "标记": 262,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run766390180298200.log",
+      "场景": "forestportui2"
+    },
+    {
+      "组": "tinkerui",
+      "专项": "匠魂工具、旧机器、双书",
+      "状态": "需修复或复核",
+      "当前日志": "run904437734545900.log",
+      "标记": 228,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901602004804100.log",
+      "场景": "tinkerui8"
+    },
+    {
+      "组": "aaui",
+      "专项": "AA 工具、能量与手册",
+      "状态": "需修复或复核",
+      "当前日志": "run904261057528000.log",
+      "标记": 250,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900375830418300.log",
+      "场景": "aaui14"
+    },
+    {
+      "组": "aaextra",
+      "专项": "AA 附属交互",
+      "状态": "需修复或复核",
+      "当前日志": "run904437734545900.log",
+      "标记": 231,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900375830418300.log",
+      "场景": "aaextra8"
+    },
+    {
+      "组": "aamachines",
+      "专项": "AA 整机接口",
+      "状态": "需修复或复核",
+      "当前日志": "run904437734545900.log",
+      "标记": 257,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900375830418300.log",
+      "场景": "aamachines7"
+    },
+    {
+      "组": "aajei",
+      "专项": "AA 配方查询与跳书",
+      "状态": "需修复或复核",
+      "当前日志": "run904261057528000.log",
+      "标记": 226,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900375830418300.log",
+      "场景": "aajei3"
+    },
+    {
+      "组": "menuui",
+      "专项": "轮盘与飞艇按键、菜单存取",
+      "状态": "需修复或复核",
+      "当前日志": "run905016847319800.log",
+      "标记": 225,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901602004804100.log",
+      "场景": "menuui7"
+    },
+    {
+      "组": "utilityui",
+      "专项": "工具与按键兼容",
+      "状态": "需修复或复核",
+      "当前日志": "run903879084641700.log",
+      "标记": 228,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901602004804100.log",
+      "场景": "utilityui7"
+    },
+    {
+      "组": "survivalui",
+      "专项": "饮食、季节、净水与口渴",
+      "状态": "需修复或复核",
+      "当前日志": "run904261057528000.log",
+      "标记": 222,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901602004804100.log",
+      "场景": "survivalui10"
+    },
+    {
+      "组": "lightui",
+      "专项": "手持和落地动态光",
+      "状态": "需修复或复核",
+      "当前日志": "run905016847319800.log",
+      "标记": 238,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901784893213500.log",
+      "场景": "lightui7"
+    },
+    {
+      "组": "storageui",
+      "专项": "上游储物、实用设备和本地皮肤",
+      "状态": "需修复或复核",
+      "当前日志": "run904660095646800.log",
+      "标记": 217,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900672258704100.log",
+      "场景": "storageui7"
+    },
+    {
+      "组": "mfsuikey",
+      "专项": "飞行模拟器与驾驶按键",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 237,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901784893213500.log",
+      "场景": "mfsuikey5"
+    },
+    {
+      "组": "forestui",
+      "专项": "林业界面",
+      "状态": "需修复或复核",
+      "当前日志": "run904437734545900.log",
+      "标记": 219,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900672258704100.log",
+      "场景": "forestui4"
+    },
+    {
+      "组": "placeui",
+      "专项": "物品摆放",
+      "状态": "需修复或复核",
+      "当前日志": "run905016847319800.log",
+      "标记": 227,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900672258704100.log",
+      "场景": "placeui6"
+    },
+    {
+      "组": "binoui",
+      "专项": "望远镜书签与重读",
+      "状态": "需修复或复核",
+      "当前日志": "run904836886314900.log",
+      "标记": 224,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901413758898200.log",
+      "场景": "binoui5"
+    },
+    {
+      "组": "guideui",
+      "专项": "恐龙手册",
+      "状态": "需修复或复核",
+      "当前日志": "run904660095646800.log",
+      "标记": 213,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900672258704100.log",
+      "场景": "guideui4"
+    },
+    {
+      "组": "worldui",
+      "专项": "图腾、沉浸工艺、野牛",
+      "状态": "需修复或复核",
+      "当前日志": "run904074475163300.log",
+      "标记": 227,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900375830418300.log",
+      "场景": "worldui6"
+    },
+    {
+      "组": "sortui",
+      "专项": "背包整理",
+      "状态": "需修复或复核",
+      "当前日志": "run904836886314900.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900850377635900.log",
+      "场景": "sortui5"
+    },
+    {
+      "组": "drillui",
+      "专项": "掘进机",
+      "状态": "需修复或复核",
+      "当前日志": "run904836886314900.log",
+      "标记": 213,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900850377635900.log",
+      "场景": "drillui4"
+    },
+    {
+      "组": "droneui",
+      "专项": "无人机",
+      "状态": "需修复或复核",
+      "当前日志": "run903879084641700.log",
+      "标记": 226,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900850377635900.log",
+      "场景": "droneui7"
+    },
+    {
+      "组": "clinicui",
+      "专项": "义体诊疗与手术",
+      "状态": "需修复或复核",
+      "当前日志": "run903879084641700.log",
+      "标记": 217,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run900850377635900.log",
+      "场景": "clinicui5"
+    },
+    {
+      "组": "geneui",
+      "专项": "基因工业与 JEI",
+      "状态": "需修复或复核",
+      "当前日志": "run904074475163300.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901043361366600.log",
+      "场景": "geneui7"
+    },
+    {
+      "组": "graveui",
+      "专项": "墓碑",
+      "状态": "需修复或复核",
+      "当前日志": "run905168865617300.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901043361366600.log",
+      "场景": "graveui6"
+    },
+    {
+      "组": "bookui",
+      "专项": "指南书、箭矢",
+      "状态": "需修复或复核",
+      "当前日志": "run905168865617300.log",
+      "标记": 227,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901043361366600.log",
+      "场景": "bookui6"
+    },
+    {
+      "组": "switchui",
+      "专项": "多结果配方",
+      "状态": "需修复或复核",
+      "当前日志": "run905168865617300.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901043361366600.log",
+      "场景": "switchui6"
+    },
+    {
+      "组": "foodui",
+      "专项": "食物与营养",
+      "状态": "需修复或复核",
+      "当前日志": "run905168865617300.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901233090201600.log",
+      "场景": "foodui5"
+    },
+    {
+      "组": "shearui",
+      "专项": "剪毛",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 218,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901233090201600.log",
+      "场景": "shearui5"
+    },
+    {
+      "组": "shieldui",
+      "专项": "苹果盾",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 220,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901233090201600.log",
+      "场景": "shieldui4"
+    },
+    {
+      "组": "durui",
+      "专项": "耐久显示",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 224,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901233090201600.log",
+      "场景": "durui4"
+    },
+    {
+      "组": "itemui",
+      "专项": "物品交互",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 222,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901413758898200.log",
+      "场景": "itemui4"
+    },
+    {
+      "组": "fieldui",
+      "专项": "野外工具",
+      "状态": "需修复或复核",
+      "当前日志": "run905343742651800.log",
+      "标记": 225,
+      "失败或补核": [
+        "AA_PHANTOM FAILURE java.lang.AssertionError: 忽略不合法维度名"
+      ],
+      "以前无错误的日志": "run901413758898200.log",
+      "场景": "fieldui4"
+    }
+  ],
+  "仍需核查": [
+    "labui",
+    "parkui",
+    "forestportui",
+    "tinkerui",
+    "aaui",
+    "aaextra",
+    "aamachines",
+    "aajei",
+    "menuui",
+    "utilityui",
+    "survivalui",
+    "lightui",
+    "storageui",
+    "mfsuikey",
+    "forestui",
+    "placeui",
+    "binoui",
+    "guideui",
+    "worldui",
+    "sortui",
+    "drillui",
+    "droneui",
+    "clinicui",
+    "geneui",
+    "graveui",
+    "bookui",
+    "switchui",
+    "foodui",
+    "shearui",
+    "shieldui",
+    "durui",
+    "itemui",
+    "fieldui"
+  ]
+}

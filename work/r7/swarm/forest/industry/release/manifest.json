@@ -1,0 +1,49 @@
+{
+  "latest": "b01a16836319-ff5d988f787a",
+  "versions": [
+    {
+      "version": "4846c3e64e58-b4fbc89481ff",
+      "jar": "mods/Gendustry-1.16.5-local-1.0.jar",
+      "jar_sha256": "4846c3e64e580758b784c969af565369b74b7defeb20fd8c2e85c2a71c97d734",
+      "qa": "qa/GendustryChecks.java",
+      "qa_sha256": "b4fbc89481ffc4cb891535962710aa1db42ab5e5628fafa799737957bf86e3dc",
+      "scenes": [
+        "geneui"
+      ],
+      "说明": "保留原有候选，工业蜂箱固定通电停机。"
+    },
+    {
+      "version": "b01a16836319-ff5d988f787a",
+      "jar": "mods/Gendustry-1.16.5-local-1.0.jar",
+      "jar_sha256": "b01a168363191c521474dd9ce2ce5479b9d6e38bd54f6fd252a6526157225d6d",
+      "qa": "qa/GendustryChecks.java",
+      "qa_sha256": "ff5d988f787a59300bf0349e364fec6d13f8a50f5f186bee3fbcad54f707ed13",
+      "scenes": [
+        "geneui"
+      ],
+      "说明": "蜂箱操作提示改为右上角切换红石模式，随测试清理遮挡截图的进度提示。沿用四档控制和液体机停机校验。"
+    },
+    {
+      "version": "c80ad2faf451-654fa06fbae0",
+      "jar": "mods/Gendustry-1.16.5-local-1.0.jar",
+      "jar_sha256": "c80ad2faf451dc6269a35ca1d966838f392657b5fe87a834c9e631cee9c52263",
+      "qa": "qa/GendustryChecks.java",
+      "qa_sha256": "654fa06fbae02776ab4301783936a107318e064d8fa44244c692e7019781d6e3",
+      "scenes": [
+        "geneui"
+      ],
+      "说明": "补工业蜂箱四档红石和 5 倍活动范围上限，保留无模式字段本地旧机断电运行。QA 覆盖八组实际自动补蜂、档位读档、容器切换、客户端按钮和同步。"
+    },
+    {
+      "version": "c80ad2faf451-b7e4f447dbdf",
+      "jar": "mods/Gendustry-1.16.5-local-1.0.jar",
+      "jar_sha256": "c80ad2faf451dc6269a35ca1d966838f392657b5fe87a834c9e631cee9c52263",
+      "qa": "qa/GendustryChecks.java",
+      "qa_sha256": "b7e4f447dbdf24951e2f5719f85f008adf3b67969a1309d44ec60df74b8979c9",
+      "scenes": [
+        "geneui"
+      ],
+      "说明": "保留工业蜂箱四档和存档控制，补验三种液体机沿用通电停机且不保存蜂箱模式。"
+    }
+  ]
+}

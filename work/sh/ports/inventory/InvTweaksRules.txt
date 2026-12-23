@@ -1,0 +1,6 @@
+# 背包区域 A、B、C 各有九格。D 为快捷栏，1 到 9 从左向右。
+# LOCKED 固定常规整理位置，FROZEN 禁止规则调动。每行一条规则。
+# 例如 D1 sword、A edibleFood、1 ironPickaxe、A1-C4 blocks、B2 35-14。
+# 在区域后加 r 倒序，矩形加 v 按列。切换方案时使用名称单独成行，末尾加英文冒号。
+# 支持关键词、旧包数字编号、注册名、#标签与 AUTOREFILL 关键词。操作前自动重读修改。
+D LOCKED

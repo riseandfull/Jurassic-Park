@@ -1,0 +1,25 @@
+{
+  "directory": "ae9388eaeda4-c7300ee5b981",
+  "qa": "qa/PlaceChecks.java",
+  "jars": [
+    "mods/Jurassic-Placeable-1.16.5-1.0.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "build.py": "325f2d273205f881b8271f96a0a46030ddfe47c08779e47c179a7e6db1076528",
+    "mapdefaults.py": "699512056ef433ca60afcaaebb6b14981f7d687e34549d33ed1cc3de13da6211",
+    "mods/Jurassic-Placeable-1.16.5-1.0.0.jar": "ae9388eaeda495bbd3775ee4e85e144ac93ea09bcf1b2d2c5c8110e6352dedbe",
+    "qa/MenuChecks.java": "ec1cf78bbbad0e4ae33e7a67a1e7bed1efa576ac720d732afefdd2b8e717fb5a",
+    "qa/PlaceChecks.java": "c7300ee5b9818418ed79f82711e9ba6e163289954f80bc9949a367eb5da242f0",
+    "src/Attraction.java": "4ab2678c0aab98dd1c9b9ee26d32430211ab54035833a9a53fec4b181e91ba20",
+    "src/ClassicDisplay.java": "d4491a7ecf2376261fcaf2cc490b38c27bebafee38810be058c82849fc59a20a",
+    "src/Decor.java": "36d353bc5a8ea494614f25ea3bb064b4bc9abdbf04d4b0c58888cf3b2654aa02",
+    "src/Drinks.java": "a63f204b2fd3ae4d6bd16fbb3dd7588abce81d53b357815b498131753860735d",
+    "src/Servings.java": "72fcdb562b62e826ee534d99f151a4cc36859d1aa288bdc97f7343f52894e7ae"
+  },
+  "测试场景": [
+    "placeui4",
+    "menuui2"
+  ],
+  "附加测试": "qa/MenuChecks.java"
+}

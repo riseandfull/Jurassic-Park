@@ -1,0 +1,22 @@
+{
+  "directory": "0e2f91f652f4-56df82a601a6",
+  "qa": "qa/FlightChecks.java",
+  "jars": [
+    "mods/Jurassic-MFS-1.16.5-1.0.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "build.py": "7aa8eef01e0aa1c9da62baf8ecde56ff97600626239ac2fe502add9b2f8e9b04",
+    "mods/Jurassic-MFS-1.16.5-1.0.0.jar": "0e2f91f652f40ef346152281164f91316ff72cc2b688dddf05be0e7777dceb83",
+    "qa/FlightChecks.java": "56df82a601a672f58605b136551637b72999dcdb54a464c3ece1cf61b37c6d0e",
+    "src/ClassicFlight.java": "a5bf4b68991a7bd4c65a2a48c3efaf5b48ab51f0adad8518fc7c5ce9fd6bf8ac",
+    "src/CockpitKeys.java": "713eb275c83cbb0826c0e2db0ebfdea70301d47611b413ec6965eb71bc8253dc",
+    "src/Service.java": "fa300a830ba920dda47e0ad163d0d9872c67244bcbe871e712056ae94dab4b8f",
+    "src/engine_large.json": "c9e15308557a20aa6fb85805481366015951384b22ec6a62d891b87acc109931",
+    "src/engine_small.json": "bee7193bc767a120f9aedd802d6f45342ae111be34f28a2fe531468a98795159",
+    "src/models.py": "5ea571b8d3955babe02fc47e94a5a40e83ad20d08a6b928f8a36e5694b48df97"
+  },
+  "测试场景": [
+    "mfsuikey2"
+  ]
+}

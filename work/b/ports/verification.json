@@ -1,0 +1,78 @@
+[
+  {
+    "file": "jurassic_field-1.16.5-1.0.0.jar",
+    "sha256": "cb34701e58ba135e44475a6764edc13eab87956d14726998275c00119fdfd191",
+    "json": 7,
+    "pack_format": 6,
+    "modId": "jurassic_field",
+    "classes": 8,
+    "classMajor": 52,
+    "recipes": 2
+  },
+  {
+    "file": "jurassic_diet-1.16.5-1.0.0.jar",
+    "sha256": "eaaa4121d4c0eb0ab57a7262ccefbd00902766d3cbd898cfc2435503e1e7d4e7",
+    "json": 8,
+    "pack_format": 6,
+    "modId": "jurassic_diet",
+    "classes": 6,
+    "classMajor": 52,
+    "recipes": 3
+  },
+  {
+    "file": "jurassic_tools-1.16.5-1.0.0.jar",
+    "sha256": "820f76b1592b0398e2bd95f74bb7e21a119a8d83ed93b924473d883412cafb1b",
+    "json": 522,
+    "pack_format": 6,
+    "modId": "jurassic_tools",
+    "classes": 6,
+    "classMajor": 52,
+    "recipes": 260
+  },
+  {
+    "file": "jurassic_ribbons-1.16.5-1.0.0.jar",
+    "sha256": "414437f7cf092e8770cbac2efb2a634aa91ed08ea8c40f36e15efb02032e448c",
+    "json": 27,
+    "pack_format": 6,
+    "modId": "jurassic_ribbons",
+    "classes": 3,
+    "classMajor": 52,
+    "recipes": 16
+  },
+  {
+    "file": "jurassic_gods-1.16.5-1.0.0.jar",
+    "sha256": "27f09003021c0d0cd2aacb855593f7f0cbc8e630a6194ad464eb67b4c5978d02",
+    "json": 131,
+    "pack_format": 6,
+    "modId": "godweapons",
+    "classes": 10,
+    "classMajor": 52,
+    "recipes": 59
+  },
+  {
+    "file": "jurassic_flight-1.16.5-1.0.0.jar",
+    "sha256": "5d60f62c4263e45d7f556105294ef4b1762351eff93525caedf11b9f97759066",
+    "json": 14,
+    "pack_format": 6,
+    "modId": "vc",
+    "classes": 8,
+    "classMajor": 52,
+    "recipes": 4
+  },
+  {
+    "file": "jurassic_creed-1.16.5-1.0.0.jar",
+    "sha256": "8c300511ff691f20a40b5c336b7c8f7fee8d5690e22c6f5602dd06093baf707f",
+    "json": 122,
+    "pack_format": 6,
+    "modId": "minecreed",
+    "classes": 10,
+    "classMajor": 52,
+    "recipes": 55
+  },
+  {
+    "file": "Jurassic-Fixes-1.16.5.zip",
+    "sha256": "421666914120fef3d0b40ed646ccacfc4c13bcbe4df43828892eb1db7e22cecb",
+    "json": 10,
+    "pack_format": 6
+  }
+]

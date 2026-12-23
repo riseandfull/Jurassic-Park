@@ -1,0 +1,24 @@
+{
+  "group": "survival",
+  "directory": "b24d5da4dffd-4571f7cf",
+  "qa": "SurvivalChecks.java",
+  "jars": [
+    "Jurassic-survival-1.16.5-1.0.0.jar"
+  ],
+  "config": [
+    "config/toughasnails/thirst.toml",
+    "config/waterstrainer/waterstrainer_loottables.txt"
+  ],
+  "sha256": {
+    "Jurassic-survival-1.16.5-1.0.0.jar": "b24d5da4dffd8464763feff94fa3f3f50eb60e8b1a1d6a44534720f81e5fa620",
+    "SurvivalChecks.java": "4571f7cfa88156d45787485e41723c58dc6bafff1aebc310029389a8e08464ac",
+    "config/toughasnails/thirst.toml": "db6e2c52d8055afcdae681952b3fd52b25cdb537baff18f54d77af31551311cd",
+    "config/waterstrainer/waterstrainer_loottables.txt": "3f8bc0dbbadfb1ca5e023b8304e9d62d617ce35115ed6a60f2e54bd4b2d32286"
+  },
+  "bytes": {
+    "Jurassic-survival-1.16.5-1.0.0.jar": 838369,
+    "SurvivalChecks.java": 58456,
+    "config/toughasnails/thirst.toml": 4399,
+    "config/waterstrainer/waterstrainer_loottables.txt": 4645
+  }
+}

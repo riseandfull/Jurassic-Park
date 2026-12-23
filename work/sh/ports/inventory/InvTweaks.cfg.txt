@@ -1,0 +1,19 @@
+# Jurassic 背包整理，兼容原包快捷键名称，组合用 +，多个组合用逗号分隔。
+enableMiddleClick=true
+showChestButtons=true
+enableSortingOnPickup=false
+enableAutoRefill=true
+autoRefillBeforeBreak=false
+autoRefillDamageThreshhold=5
+enableSounds=true
+enableShortcuts=true
+enableAutoEquipArmor=false
+enableServerItemSwap=true
+enableConfigLoadedMesssage=false
+invertToolDamageSorting=true
+shortcutKeyAllItems=LCONTROL+LSHIFT, RCONTROL+RSHIFT
+shortcutKeyEverything=SPACE
+shortcutKeyOneItem=LCONTROL, RCONTROL
+shortcutKeyToUpperSection=UP
+shortcutKeyToLowerSection=DOWN
+shortcutKeyDrop=LALT, RALT

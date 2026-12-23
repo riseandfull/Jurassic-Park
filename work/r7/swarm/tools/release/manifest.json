@@ -1,0 +1,28 @@
+{
+  "directory": "7259243308f7-a3611919d2bc-8201d5a9",
+  "qa": "qa/UtilityChecks.java",
+  "jars": [
+    "mods/Jurassic-Utilities-1.16.5-1.0.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "build.py": "0a6557657d765c5b7b5b8fa7ff795b5e6c439c60da3d74954a5c95b90ba7a545",
+    "mods/Jurassic-Utilities-1.16.5-1.0.0.jar": "7259243308f752d398eeabfb4b86eef4e290c928f967b0360bb3dd38301da3fd",
+    "qa/MenuChecks.java": "8201d5a9ba786535faa0f4166cb8ba3f6fdbc36a53e5042ef0d5f221dce64552",
+    "qa/UtilityChecks.java": "a3611919d2bcdd0086000f2a2773caac005e4b7837cfc349dc01787f4e5ed424",
+    "src/ClassicUtilities.java": "c7a224c6cc3dabe7fe2106341176ae55ba273247e3dc68b7619998415bf0d5b5",
+    "src/HouseOptions.java": "cb6e5398fd4bf74a1c26517afc50f12c7652c2a77ce78c20f7ce40ab3d6c45e3",
+    "src/HousePlan.java": "7bb48a38e292bb94fb99cb1684ac6775a088973ee71ab82149bad67a32dfcf33",
+    "src/SlotShortcut.java": "3c5c573ebf9457c13e5e38d1c1123424387024eed68182e1aeaaf63a6d433a88",
+    "src/TabSearch.java": "1f652eb897af50fa3973a2ee35674aa0f618ba8033adf75ef201b8f8ee8f73a9",
+    "src/WheelActions.java": "9334d17ddfe8fa7bb7b432b2d6245252b2ee29ee1c9047025f5b09d7cbe1d3ab",
+    "src/WheelEntry.java": "3983641937366f87ccb20f12034318a99bf56bf14c1f43aeadfae749e4ebff23",
+    "src/WheelFile.java": "888a22637a8a8dbe4499974ccb1f3922bf3367b64cffbb488c30aa1cbed2caed",
+    "src/WheelText.java": "725201ca9d81cc2c96356b680246959d5da802dbd7857179d4e1b33571134da2"
+  },
+  "测试场景": [
+    "utilityui4",
+    "menuui4"
+  ],
+  "附加测试": "qa/MenuChecks.java"
+}

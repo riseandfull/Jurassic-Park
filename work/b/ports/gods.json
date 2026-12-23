@@ -1,0 +1,1053 @@
+{
+  "air_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:ghast_tear"
+      }
+    ],
+    "result": {
+      "item": "godweapons:air_essence",
+      "count": 1
+    }
+  },
+  "light_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:ender_eye"
+      }
+    ],
+    "result": {
+      "item": "godweapons:light_essence",
+      "count": 1
+    }
+  },
+  "dark_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:ender_pearl"
+      }
+    ],
+    "result": {
+      "item": "godweapons:dark_essence",
+      "count": 1
+    }
+  },
+  "fire_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:blaze_powder"
+      }
+    ],
+    "result": {
+      "item": "godweapons:fire_essence",
+      "count": 1
+    }
+  },
+  "defense_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:emerald"
+      }
+    ],
+    "result": {
+      "item": "godweapons:defense_essence",
+      "count": 1
+    }
+  },
+  "power_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:diamond"
+      }
+    ],
+    "result": {
+      "item": "godweapons:power_essence",
+      "count": 1
+    }
+  },
+  "speed_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:water_essence"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "result": {
+      "item": "godweapons:speed_essence",
+      "count": 1
+    }
+  },
+  "water_essence": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecraft:water_bucket"
+      }
+    ],
+    "result": {
+      "item": "godweapons:water_essence",
+      "count": 1
+    }
+  },
+  "ring": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "X X",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:sacred_gold"
+      }
+    },
+    "result": {
+      "item": "godweapons:ring",
+      "count": 1
+    }
+  },
+  "air_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:air_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:air_ring",
+      "count": 1
+    }
+  },
+  "light_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:light_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:light_ring",
+      "count": 1
+    }
+  },
+  "dark_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:dark_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:dark_ring",
+      "count": 1
+    }
+  },
+  "fire_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:fire_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:fire_ring",
+      "count": 1
+    }
+  },
+  "defense_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:defense_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:defense_ring",
+      "count": 1
+    }
+  },
+  "power_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:power_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:power_ring",
+      "count": 1
+    }
+  },
+  "speed_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:speed_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:speed_ring",
+      "count": 1
+    }
+  },
+  "water_ring": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:ring"
+      },
+      {
+        "item": "godweapons:water_essence"
+      }
+    ],
+    "result": {
+      "item": "godweapons:water_ring",
+      "count": 1
+    }
+  },
+  "soul": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecraft:spider_eye"
+      },
+      {
+        "item": "minecraft:rotten_flesh"
+      },
+      {
+        "item": "minecraft:bone"
+      }
+    ],
+    "result": {
+      "item": "godweapons:soul",
+      "count": 1
+    }
+  },
+  "ice_soul": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      "YXY",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:soul"
+      },
+      "Y": {
+        "item": "minecraft:packed_ice"
+      }
+    },
+    "result": {
+      "item": "godweapons:ice_soul",
+      "count": 1
+    }
+  },
+  "gold_soul": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "XYX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:gold_crystal"
+      },
+      "Y": {
+        "item": "godweapons:soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:gold_soul",
+      "count": 1
+    }
+  },
+  "emerald_soul": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "XYX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:emerald_crystal"
+      },
+      "Y": {
+        "item": "godweapons:soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:emerald_soul",
+      "count": 1
+    }
+  },
+  "fire_soul": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "XYX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:blaze_powder"
+      },
+      "Y": {
+        "item": "godweapons:soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:fire_soul",
+      "count": 1
+    }
+  },
+  "crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "X",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "item": "godweapons:crystal",
+      "count": 1
+    }
+  },
+  "diamond_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:diamond"
+      },
+      "Y": {
+        "item": "godweapons:crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:diamond_crystal",
+      "count": 1
+    }
+  },
+  "emerald_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "Y",
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:crystal"
+      },
+      "Y": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "result": {
+      "item": "godweapons:emerald_crystal",
+      "count": 1
+    }
+  },
+  "gold_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:gold_ingot"
+      },
+      "Y": {
+        "item": "godweapons:crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:gold_crystal",
+      "count": 1
+    }
+  },
+  "gold_soul_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:gold_soul"
+      },
+      "Y": {
+        "item": "godweapons:crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:gold_soul_crystal",
+      "count": 1
+    }
+  },
+  "ice_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      " X ",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:diamond_crystal"
+      },
+      "Y": {
+        "item": "minecraft:packed_ice"
+      }
+    },
+    "result": {
+      "item": "godweapons:ice_crystal",
+      "count": 1
+    }
+  },
+  "soul_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:soul"
+      },
+      "Y": {
+        "item": "godweapons:crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:soul_crystal",
+      "count": 1
+    }
+  },
+  "frost_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      "YXY",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:ice_crystal"
+      },
+      "Y": {
+        "item": "godweapons:ice_soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:frost_crystal",
+      "count": 1
+    }
+  },
+  "demon_crystal": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "XYX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:fire_soul"
+      },
+      "Y": {
+        "item": "godweapons:diamond_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:demon_crystal",
+      "count": 1
+    }
+  },
+  "boreas_sword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " XX",
+      "XYX",
+      "OX "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:frost_crystal"
+      },
+      "Y": {
+        "item": "godweapons:ice_soul"
+      },
+      "O": {
+        "item": "godweapons:obsidian_stick"
+      }
+    },
+    "result": {
+      "item": "godweapons:boreas_sword",
+      "count": 1
+    }
+  },
+  "storm_hammer": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:storm_head"
+      },
+      {
+        "item": "godweapons:diamond_hammer"
+      }
+    ],
+    "result": {
+      "item": "godweapons:storm_hammer",
+      "count": 1
+    }
+  },
+  "diamond_hammer": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:hammer_head"
+      },
+      {
+        "item": "godweapons:hammer_handle"
+      }
+    ],
+    "result": {
+      "item": "godweapons:diamond_hammer",
+      "count": 1
+    }
+  },
+  "oath_sword": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:oath_blade"
+      },
+      {
+        "item": "godweapons:smite_sword"
+      }
+    ],
+    "result": {
+      "item": "godweapons:oath_sword",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:smite\",lvl:5s},{id:\"minecraft:knockback\",lvl:10s}]}"
+    }
+  },
+  "smite_sword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " XX",
+      "XXX",
+      "YX "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:gold_crystal"
+      },
+      "Y": {
+        "item": "godweapons:obsidian_stick"
+      }
+    },
+    "result": {
+      "item": "godweapons:smite_sword",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:smite\",lvl:5s}]}"
+    }
+  },
+  "hades_sword": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:hades_blade"
+      },
+      {
+        "item": "godweapons:demon_sword"
+      }
+    ],
+    "result": {
+      "item": "godweapons:hades_sword",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:5s},{id:\"minecraft:knockback\",lvl:5s}]}"
+    }
+  },
+  "demon_sword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " XX",
+      "XYX",
+      "ZX "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:demon_crystal"
+      },
+      "Y": {
+        "item": "godweapons:fire_soul"
+      },
+      "Z": {
+        "item": "godweapons:obsidian_stick"
+      }
+    },
+    "result": {
+      "item": "godweapons:demon_sword",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:fire_aspect\",lvl:5s}]}"
+    }
+  },
+  "apollo_bow": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "XY ",
+      "X Y",
+      "XY "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:emerald_string"
+      },
+      "Y": {
+        "item": "godweapons:pyro_stick"
+      }
+    },
+    "result": {
+      "item": "godweapons:apollo_bow",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:flame\",lvl:10s},{id:\"minecraft:knockback\",lvl:1s},{id:\"minecraft:punch\",lvl:5s},{id:\"minecraft:power\",lvl:5s}]}"
+    }
+  },
+  "storm_head": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "YYY",
+      "YZY"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:soul_crystal"
+      },
+      "Y": {
+        "item": "godweapons:diamond_crystal"
+      },
+      "Z": {
+        "item": "godweapons:hammer_head"
+      }
+    },
+    "result": {
+      "item": "godweapons:storm_head",
+      "count": 1
+    }
+  },
+  "hammer_head": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "YYY",
+      "YYY"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:diamond"
+      },
+      "Y": {
+        "item": "godweapons:diamond_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:hammer_head",
+      "count": 1
+    }
+  },
+  "oath_blade": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " XX",
+      "XXX",
+      "YX "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:gold_crystal"
+      },
+      "Y": {
+        "item": "godweapons:gold_soul_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:oath_blade",
+      "count": 1
+    }
+  },
+  "hades_blade": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " YY",
+      "YYY",
+      "XY "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:fire_soul"
+      },
+      "Y": {
+        "item": "godweapons:demon_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:hades_blade",
+      "count": 1
+    }
+  },
+  "hammer_handle": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X ",
+      "Y ",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:diamond_crystal"
+      },
+      "Y": {
+        "item": "godweapons:obsidian_stick"
+      }
+    },
+    "result": {
+      "item": "godweapons:hammer_handle",
+      "count": 1
+    }
+  },
+  "ares_chestplate": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "Z Z",
+      "ZYZ",
+      "ZXZ"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:r_iron_chestplate"
+      },
+      "Y": {
+        "item": "godweapons:fire_soul"
+      },
+      "Z": {
+        "item": "godweapons:demon_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:ares_chestplate",
+      "count": 1
+    }
+  },
+  "r_iron_chestplate": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      "YXY",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:iron_chestplate"
+      },
+      "Y": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "result": {
+      "item": "godweapons:r_iron_chestplate",
+      "count": 1
+    }
+  },
+  "r_iron_boots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      "YXY",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:iron_boots"
+      },
+      "Y": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "result": {
+      "item": "godweapons:r_iron_boots",
+      "count": 1
+    }
+  },
+  "r_iron_boots_pair": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:r_iron_boot"
+      }
+    },
+    "result": {
+      "item": "godweapons:r_iron_boots",
+      "count": 1
+    }
+  },
+  "hermes_boots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:hermes_boot"
+      }
+    },
+    "result": {
+      "item": "godweapons:hermes_boots",
+      "count": 1
+    }
+  },
+  "r_iron_boot": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:r_iron_boots"
+      }
+    ],
+    "result": {
+      "item": "godweapons:r_iron_boot",
+      "count": 2
+    }
+  },
+  "hermes_boot": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Z ",
+      "YXY",
+      " Z "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:r_iron_boot"
+      },
+      "Y": {
+        "item": "godweapons:gold_feather"
+      },
+      "Z": {
+        "item": "godweapons:gold_soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:hermes_boot",
+      "count": 1
+    }
+  },
+  "obsidian_stick": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    "result": {
+      "item": "godweapons:obsidian_stick",
+      "count": 1
+    }
+  },
+  "pyro_stick": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:demon_crystal"
+      },
+      "Y": {
+        "item": "godweapons:emerald_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:pyro_stick",
+      "count": 3
+    }
+  },
+  "cursed_steel": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " X ",
+      "XYX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:dark_steel"
+      },
+      "Y": {
+        "item": "godweapons:soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:cursed_steel",
+      "count": 1
+    }
+  },
+  "sacred_gold": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "ZYZ",
+      "YXY",
+      "ZYZ"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:soul"
+      },
+      "Y": {
+        "item": "godweapons:gold_crystal"
+      },
+      "Z": {
+        "item": "godweapons:gold_soul"
+      }
+    },
+    "result": {
+      "item": "godweapons:sacred_gold",
+      "count": 1
+    }
+  },
+  "emerald_string": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "godweapons:emerald_soul"
+      },
+      "Y": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "godweapons:emerald_string",
+      "count": 3
+    }
+  },
+  "gold_feather": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " Y ",
+      "YXY",
+      " Y "
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:feather"
+      },
+      "Y": {
+        "item": "godweapons:gold_crystal"
+      }
+    },
+    "result": {
+      "item": "godweapons:gold_feather",
+      "count": 1
+    }
+  },
+  "recipe_book": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "godweapons:cursed_steel"
+      },
+      {
+        "item": "minecraft:book"
+      }
+    ],
+    "result": {
+      "item": "godweapons:recipe_book",
+      "count": 1
+    }
+  },
+  "dark_steel": {
+    "type": "minecraft:smelting",
+    "ingredient": {
+      "item": "godweapons:dark_steel_ore"
+    },
+    "result": "godweapons:dark_steel",
+    "experience": 5.0,
+    "cookingtime": 200
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "group": "tconstruct",
+  "directory": "e1666aa8627a-039b5ec4",
+  "qa": "TinkerChecks.java",
+  "jars": [
+    "Jurassic-tconstruct-1.16.5-1.0.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "Jurassic-tconstruct-1.16.5-1.0.0.jar": "e1666aa8627a3a0585d4c023c0d1ad8ecbc83cd3d5ba1dce8d4a8b4e8f073aa6",
+    "TinkerChecks.java": "039b5ec4966fccbcb8a7d13951ed9e590ca021eb0b9569ec52097b58995508df"
+  },
+  "bytes": {
+    "Jurassic-tconstruct-1.16.5-1.0.0.jar": 1661680,
+    "TinkerChecks.java": 70965
+  }
+}

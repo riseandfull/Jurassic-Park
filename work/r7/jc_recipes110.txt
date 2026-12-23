@@ -1,0 +1,83 @@
+45 Smelting((DINOSAUR_MEAT, 1, id), (DINOSAUR_STEAK, 1, id), 5.0f
+50 mix((planks, 4), {ANCIENT_LOGS.get(type)}
+51 ((ANCIENT_STAIRS.get(type), 4), {"w  ", "ww ", "www", w=planks}
+52 ((ANCIENT_STAIRS.get(type), 4), {"  w", " ww", "www", w=planks}
+53 ((ANCIENT_SLABS.get(type), 6), {"www", w=planks}
+55 Smelting((GYPSUM_COBBLESTONE), (GYPSUM_STONE), 1.5f
+56 ((IRON_BLADES), {"I I", " S ", "I I", I=iron_ingot, S=stick}
+57 ((IRON_ROD, 4), {"ISI", "ISI", "ISI", I=iron_ingot, S=stick}
+58 ((FOSSIL_GRINDER), {"lBl", "rRr", "IPI", I=iron_ingot, R=IRON_ROD, B=IRON_BLADES, r=redstone, l=(dye, 1, 4), P=piston}
+59 ((PLASTER_AND_BANDAGE, 9), {"PGP", "GWG", "PGP", P=paper, W=wool, G=GYPSUM_POWDER}
+60 ((GYPSUM_STONE), {"GGG", "GGG", "GGG", G=GYPSUM_POWDER}
+61 ((GYPSUM_BRICKS, 4), {"SS", "SS", S=GYPSUM_STONE}
+62 ((CLEANING_STATION), {"iii", "RGR", "IBI", i=iron_ingot, B=bucket, G=glass_pane, R=redstone, I=iron_block}
+63 ((REINFORCED_STONE, 8), {"PPP", "PWP", "PPP", P=stone, W=iron_ingot}
+64 ((REINFORCED_BRICKS, 8), {"PPP", "PWP", "PPP", P=stonebrick, W=iron_ingot}
+65 ((REINFORCED_BRICKS, 4), {"SS", "SS", S=REINFORCED_STONE}
+66 ((EMPTY_TEST_TUBE, 8), {"G", "G", G=glass}
+67 ((PETRI_DISH, 4), {"G G", "GGG", G=glass_pane}
+68 mix((PETRI_DISH_AGAR, 4), {PETRI_DISH, PETRI_DISH, PETRI_DISH, PETRI_DISH, LIQUID_AGAR}
+69 (((EMPTY_SYRINGE), {" I ", " T ", "III", I="nuggetIron", T=EMPTY_TEST_TUBE})
+70 Smelting((potionitem, 1, 0), (DNA_NUCLEOTIDES), 1.0f
+71 ((DNA_EXTRACTOR), {"III", "SAP", "HII", I=iron_ingot, S=COMPUTER_SCREEN, A=DNA_ANALYZER, P=glass_pane, H=HARD_DRIVE}
+72 ((DNA_SEQUENCER), {"IAI", "SAI", "HAK", I=iron_ingot, A=DNA_ANALYZER, S=COMPUTER_SCREEN, H=HARD_DRIVE, K=KEYBOARD}
+73 ((DNA_SYNTHESIZER), {"IIS", "ICD", "IIC", I=iron_ingot, S=COMPUTER_SCREEN, C=ADVANCED_CIRCUIT, D=HARD_DRIVE}
+74 (((EMBRYONIC_MACHINE), {"npb", "ngb", "iib", n="nuggetIron", p=piston, g=glowstone_dust, b=stone_button, i=iron_ingot})
+75 (((EMBRYONIC_MACHINE), {"npb", "ngb", "iib", n="nuggetIron", p=piston, g=glowstone_dust, b=wooden_button, i=iron_ingot})
+76 ((EMBRYO_CALCIFICATION_MACHINE), {"iBK", "RCR", "RIR", i=iron_ingot, I=iron_block, B=bowl, K=KEYBOARD, R=IRON_ROD, C=BASIC_CIRCUIT}
+77 ((INCUBATOR), {"GIG", "RRR", "IKI", I=iron_ingot, R=comparator, G=glass, K=KEYBOARD}
+78 ((DNA_COMBINATOR_HYBRIDIZER), {"SCS", "IDI", " K ", S=COMPUTER_SCREEN, C=BASIC_CIRCUIT, I=iron_ingot, D=HARD_DRIVE, L=KEYBOARD}
+79 mix((PLANT_CELLS_PETRI_DISH), {PLANT_CELLS, PETRI_DISH_AGAR}
+80 ((IRON_NUGGET, 9), {"i", i=iron_ingot}
+81 (new ShapelessOre((BASIC_CIRCUIT, 2), {"nuggetIron", "nuggetIron", "nuggetIron", "nuggetIron", gold_nugget, gold_nugget, gold_nugget, gold_nugget, redstone})
+82 (new ShapelessOre((ADVANCED_CIRCUIT, 1), {BASIC_CIRCUIT, BASIC_CIRCUIT, "nuggetIron", gold_nugget, redstone})
+83 (((STORAGE_DISC), {" I ", "ICI", " I ", I="nuggetIron", C=BASIC_CIRCUIT})
+84 (((LASER), {"IDI", "ICI", "IRI", I="nuggetIron", C=BASIC_CIRCUIT, D=diamond, R=redstone})
+85 (((HARD_DRIVE), {"CLI", "i  ", "iib", i="nuggetIron", C=ADVANCED_CIRCUIT, L=LASER, I=iron_ingot, b=stone_button})
+86 mix((AJUGINUCULA_SMITHII_OIL), {AJUGINUCULA_SMITHII_LEAVES, AJUGINUCULA_SMITHII_LEAVES, AJUGINUCULA_SMITHII_LEAVES, AJUGINUCULA_SMITHII_LEAVES, glass_bottle}
+87 ((mossy_cobblestone, 4), {"MCM", "CMC", "MCM", M=MOSS, C=cobblestone}
+88 ((stonebrick, 4, 1), {"MCM", "CMC", "MCM", M=MOSS, C=(stonebrick, 1, 0)}
+89 ((COMPUTER_SCREEN), {"IGI", "RPB", "CQI", I=iron_ingot, G=(dye, 1, 2), R=(dye, 1, 1), P=glass_pane, B=(dye, 1, 4), C=BASIC_CIRCUIT, Q=quartz}
+90 ((KEYBOARD), {"bbb", "bbb", "psc", b=stone_button, p=stone_pressure_plate, s=stone_slab, c=BASIC_CIRCUIT}
+91 ((PEAT_MOSS), {"MMM", "MMM", "MMM", M=MOSS}
+92 (((DNA_ANALYZER), {"iGi", "CLi", "iii", i="nuggetIron", G=glass, C=ADVANCED_CIRCUIT, L=LASER})
+93 ((CAR_CHASSIS), {"III", "I I", "III", I=iron_ingot}
+94 ((CAR_ENGINE_SYSTEM), {"BIL", "cRC", "BpP", B=iron_bars, I=iron_ingot, L=lever, c=comparator, R=repeater, C=cauldron, p=stone_pressure_plate, P=piston}
+95 ((CAR_ENGINE_SYSTEM), {"LIB", "CRc", "PpB", B=iron_bars, I=iron_ingot, L=lever, c=comparator, R=repeater, C=cauldron, p=stone_pressure_plate, P=piston}
+96 ((CAR_SEATS), {"LWL", "LSL", "III", L=leather, W=wool, S=saddle, I=iron_ingot}
+97 ((CAR_WINDSCREEN), {" I ", "IPI", " I ", I=iron_ingot, P=glass_pane}
+98 ((CAR_TIRE, 2), {"ISI", "SPS", "ISI", I=(dye, 1, 0), S=slime_ball, P=piston}
+99 ((UNFINISHED_CAR), {"SCW", "TEI", "TTT", I=iron_ingot, C=CAR_CHASSIS, W=CAR_WINDSCREEN, T=CAR_TIRE, E=CAR_ENGINE_SYSTEM}
+100 ((UNFINISHED_CAR), {"WCS", "IET", "TTT", I=iron_ingot, C=CAR_CHASSIS, W=CAR_WINDSCREEN, T=CAR_TIRE, E=CAR_ENGINE_SYSTEM}
+101 ((JEEP_WRANGLER), {"LRL", "TCR", "LRL", L=(dye, 1, 7), R=(dye, 1, 1), C=UNFINISHED_CAR, T=CAR_TIRE}
+102 ((JEEP_WRANGLER), {"LRL", "RCT", "LRL", L=(dye, 1, 7), R=(dye, 1, 1), C=UNFINISHED_CAR, T=CAR_TIRE}
+103 ((FEEDER), {"TDT", "ICI", "SSS", T=iron_trapdoor, D=dispenser, I=iron_ingot, C=chest, S=cobblestone}
+104 mix((CHILEAN_SEA_BASS), {cooked_fish, WILD_ONION, carrot, AJUGINUCULA_SMITHII_LEAVES}
+105 Smelting(GRACILARIA, (LIQUID_AGAR), 0.0f
+106 ((MURAL), {"IWI", "WPW", "IWI", I=iron_ingot, W=wool, P=painting}
+107 ((AMBER_CANE), {"A", "|", "|", A=AMBER, ('|'), stick}
+108 ((AMBER_KEYCHAIN), {"A", "#", A=AMBER, ('#'), iron_ingot}
+109 ((MR_DNA_KEYCHAIN), {"A", "#", A=DNA_NUCLEOTIDES, ('#'), iron_ingot}
+110 (((PADDOCK_SIGN), {"III", "SSS", "III", I="nuggetIron", S=sign})
+111 ((FIELD_GUIDE), {"WBW", "PPP", "WBW", W=(wool, 1, 3), B=bone, P=paper}
+112 ((CLEAR_GLASS, 8), {"GGG", "GIG", "GGG", G=glass, I=iron_ingot}
+113 GrowthSerum(cooked_beef
+114 GrowthSerum(cooked_chicken
+115 GrowthSerum(cooked_fish
+116 GrowthSerum(cooked_mutton
+117 GrowthSerum(cooked_porkchop
+118 GrowthSerum(cooked_rabbit
+120 GrowthSerum((DINOSAUR_STEAK, 1, getDinosaurId(dinosaur))
+122 PaleoBale(PALEO_BALE_CYCADEOIDEA
+123 PaleoBale(PALEO_BALE_CYCAD
+124 PaleoBale(PALEO_BALE_FERN
+125 PaleoBale(PALEO_BALE_LEAVES
+126 PaleoBale(PALEO_BALE_OTHER
+127 ((ATTRACTION_SIGN), {"III", "SSS", "III", I=iron_ingot, S=sign}
+135 mix((ATTRACTION_SIGN, 1, var1_7), {(ATTRACTION_SIGN, 1, previous)}
+140 private static void addPaleoBale(PaleoBaleBlock block) {
+142 ((block, func_149634_a(ingredient) instanceof DoublePlantBlock ? 2 : 1), {"###", "###", "###", ('#'), ingredient}
+146 private static void addGrowthSerum(Item meat) {
+147 GrowthSerum((meat)
+150 private static void addGrowthSerum(ItemStack meat) {
+151 mix((GROWTH_SERUM), {golden_carrot, EMPTY_SYRINGE, water_bucket, meat}

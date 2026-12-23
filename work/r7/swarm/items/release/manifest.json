@@ -1,0 +1,58 @@
+{
+  "directory": "2805132dbfa8-7ea7c6f90b92",
+  "qa": "qa/ItemPortChecks.java",
+  "jars": [
+    "mods/jurassic_creed-1.16.5-1.0.0.jar",
+    "mods/jurassic_field-1.16.5-1.0.0.jar",
+    "mods/jurassic_flight-1.16.5-1.0.0.jar",
+    "mods/jurassic_gods-1.16.5-1.0.0.jar",
+    "mods/jurassic_ribbons-1.16.5-1.0.0.jar",
+    "mods/jurassic_tools-1.16.5-1.0.0.jar"
+  ],
+  "config": [],
+  "sha256": {
+    "build.py": "fdf4cf7066a682897db9fc946f2db523ce71adb42fea92599c03f3aa29e64fa4",
+    "creed.json": "d46071988a15082ad56baf8de24444bbe313f9b1da5c24a911fe7b7bb37e9f0b",
+    "gods.json": "ad475f358f9da3b9f376f1119e77bbf0366614a0a6ecf96971dd7375795e64fd",
+    "mods/jurassic_creed-1.16.5-1.0.0.jar": "0f9bd4ef154d126709d79fc40c031feb0aadba437e9cae33ba9c80f0df628924",
+    "mods/jurassic_field-1.16.5-1.0.0.jar": "a99e0c625273515f1f1f4addf644df7e98bba893263b3187214da4db2f67fddc",
+    "mods/jurassic_flight-1.16.5-1.0.0.jar": "fa1bb751b7be3c36a3dfd19a1c8eb79b0a34b6118b0fc7616ef83f42e32575a6",
+    "mods/jurassic_gods-1.16.5-1.0.0.jar": "a472fd17355b9d8ca844b47a6d334a44893298623a5c9f736bb5f349b3c0c42e",
+    "mods/jurassic_ribbons-1.16.5-1.0.0.jar": "ec7a6e4a7aba4a0c88e55fd14ebe6ab36107e1e2b3d2e2e3794eccbbe4cb3c11",
+    "mods/jurassic_tools-1.16.5-1.0.0.jar": "ffa8df36beac04e2a0ce11cdef048970531b44717d1528eb89d05c4f43d2b2a9",
+    "qa/ItemPortChecks.java": "7ea7c6f90b9258811eb88897e2251a8eb78108c7e2e61ef3989861fd09cf2440",
+    "src/jurassic/creed/Creed.java": "5f6b74ed00a1e467350ab434d87f6674b39930e0c3072d71f33cff62bb14ec60",
+    "src/jurassic/creed/CreedClient.java": "07446c6625258952fd12c90cc4e07543d129608ad382924b0112b47dd7993e1f",
+    "src/jurassic/creed/CreedShot.java": "a3b86ad611e4c57e9f2bfad8b32c10188c53beb393900e4c1391c55861f7a2ab",
+    "src/jurassic/field/FieldTools.java": "fcdf3db023f0b4b8446233715a00c126bc6dee130a9816731a580da5785ade5c",
+    "src/jurassic/field/VeinKey.java": "53ad6b1063afa8c3e5f3ca503b9b9c9a89ab10f69cb5b9e4c46a05b8b9630a32",
+    "src/jurassic/field/VeinRules.java": "f86d172d04f589e8bbbe7cff4bf5f8eefce96be3b4da6e91adffe6e400c4d579",
+    "src/jurassic/field/VeinScreen.java": "1da02c78a747ee38a3d0c6dbaaa40042e971954a5d5d998bc69a20d2aa59d488",
+    "src/jurassic/field/VeinSync.java": "503383fdf191166881e664fae9a1f7eea0333341692a2581f18233cc9c355391",
+    "src/jurassic/field/Veins.java": "f4f14e87132ef085c12161a6497ccfc8a04f89dea0b54eccc59445c666f794a1",
+    "src/jurassic/flight/Flight.java": "1074abd9e7c3ed10aa058cd09919442b8bdedbe7183b891d38242e7127aabb0b",
+    "src/jurassic/flight/FlightSettings.java": "69b90fa12320112200a696039a636961b976325adaad76d598899e5e45b7e0d2",
+    "src/jurassic/flight/Pilot.java": "d382b52b81801c2599c769ce8b652ee920cab8e7291df58318a1ed6e50d08d0d",
+    "src/jurassic/flight/ShipParts.java": "7535ea395b27f9a340e7fc363f30d88adb352b63e764a475e80f23589e9a55f9",
+    "src/jurassic/gods/Gods.java": "bf29a4138403936cf78a14b2ae6c0e3075f6c40bf7026e88f9e621f171dfc7d3",
+    "src/jurassic/gods/GodsClient.java": "4dadecea10df6e643f9089126a22faf7e87c231840dbd6dbfe41c6b9f20b185b",
+    "src/jurassic/ribbons/RibbonModel.java": "667d700ceddd70e6d2699b38238adc4024852c6ad41d993e73edbec0bee51100",
+    "src/jurassic/ribbons/RibbonSettings.java": "4c2092fe2317c5cd20cbbd11d51bfbdb2bee5809d5e0407e86ee17483701e992",
+    "src/jurassic/ribbons/Ribbons.java": "4cd913ef282eaed3d17fed4fcc1a574834ec99da3ef65c168b713179d57e614b",
+    "src/jurassic/tools/Materials.java": "113f3263c1b0f0dca9abd47690e2b200923d4fde9a914e8ee021c97b115f7c89",
+    "src/jurassic/tools/Tools.java": "ddbff04b0fe446a928d5673527b3ccbe0922801f7ef4bb6994265e912356ae3a"
+  },
+  "测试场景": [
+    "itemui2",
+    "fieldui1"
+  ],
+  "构建选项": [
+    "--only",
+    "creed",
+    "field",
+    "flight",
+    "gods",
+    "ribbons",
+    "tools"
+  ]
+}

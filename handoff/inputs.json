@@ -1,0 +1,166 @@
+{
+  "patches": {
+    "pamhc2foodextended-1.16.3-1.0.5.jar": {
+      "sha256": "667d7369cea60a4fdd23eefaec310025dedddc858424c0900ea3443352b55512",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-extended/files/4767274",
+      "url": "https://mediafilez.forgecdn.net/files/4767/274/pamhc2foodextended-1.16.3-1.0.5.jar"
+    },
+    "corail_recycler-1.16.5-5.2.1.jar": {
+      "sha256": "3eb3bf6fb530d7d30a4cbb3b2a53b5db79c7a4e0cac166d5d6fbb1e1b23fcb71",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/corail-recycler/files/4686995",
+      "url": "https://mediafilez.forgecdn.net/files/4686/995/corail_recycler-1.16.5-5.2.1.jar"
+    },
+    "Immersive-Vehicles-1.16.5-25.0.0.jar": {
+      "sha256": "1935d934e28d358119ef9e638f78407430a54b956dfdaa49cdb035d391b0fa0e",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator/files/10155440",
+      "url": "https://mediafilez.forgecdn.net/files/10155/440/Immersive-Vehicles-1.16.5-25.0.0.jar"
+    },
+    "CyclopsCore-1.16.5-1.13.0.jar": {
+      "sha256": "987be73ec4b2c38ff6b25c2e4693b8e1a9631c7fdf812e0b03e8d0654d56078b",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core/files/3900678",
+      "url": "https://mediafilez.forgecdn.net/files/3900/678/CyclopsCore-1.16.5-1.13.0.jar"
+    },
+    "MTS-Official-Pack-1.16.5-V30.jar": {
+      "sha256": "0110eeaec6853010bca542dc1101b04d083eed2102323ca83787359b881da96f",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/transport-simulator-official-vehicle-set/files/10156179",
+      "url": "https://mediafilez.forgecdn.net/files/10156/179/MTS-Official-Pack-1.16.5-V30.jar"
+    },
+    "WaterStrainer-1.16.3-10.0.0.jar": {
+      "sha256": "d733b2015df3a5e48c71bbfcfd29ba2e76f4d51ab3a6bd0b9c631548192c13b3",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/water-strainer/files/3073517",
+      "url": "https://mediafilez.forgecdn.net/files/3073/517/WaterStrainer-1.16.3-10.0.0.jar"
+    },
+    "Ambience-1.16.5-1.0.0.jar": {
+      "sha256": "eb7027a0b5b864c01e7cdf75699a866dc9b6aa8e219a7143ecbd861adcb8177f",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ambience-extras/files/3412113",
+      "url": "https://mediafilez.forgecdn.net/files/3412/113/Ambience-1.16.5-1.0.0.jar"
+    }
+  },
+  "mods": {
+    "baubles-": {
+      "file": "baubles-1.8.7.1-1.16.5.jar",
+      "sha256": "c07e39a9d5eac43e795d539d79f90c9bf7b0461731e5234d52495c26b65696e6",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/baubles-reborn/files/3339230"
+    },
+    "CookingForBlockheads": {
+      "file": "CookingForBlockheads_1.16.5-9.3.4.jar",
+      "sha256": "f15e0dd72def3b4f36b03e5175f4fb94853dce0128abae050531312f384a1dc4",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads/files/3445172"
+    },
+    "jei-": {
+      "file": "jei-1.16.5-7.8.1.1018.jar",
+      "sha256": "aae37e2192a635edc44c49721d3622b973a109e80deefd3fe60c0b2990ddd1e2",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jei/files/8526964"
+    },
+    "forestry-": {
+      "file": "forestry-1.16.5-6.0.14.jar",
+      "sha256": "307c01abdce96191b1cb5e3086bdc1ef94310bb75a9f5187d07f3d71e3880a7c",
+      "page": "https://modmaven.dev/net/sengir/forestry/forestry-1.16.5/6.0.14/forestry-1.16.5-6.0.14.jar"
+    },
+    "gravestone-": {
+      "file": "gravestone-1.16.5-1.0.7.jar",
+      "sha256": "96fcf52b4931a9b7dffe21683ad6ad7598fe39497e2af478b4a2492a5ebbba0a",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/gravestone-mod/files/3447911"
+    },
+    "placeableitems-": {
+      "file": "placeableitems-4.5.1.jar",
+      "sha256": "81ff03dee872fe6f2636c9d21d924f0e0f8cb097472f79fc717af36a6aa5542c",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/placeable-items/files/3777809"
+    },
+    "pamhc2crops-": {
+      "file": "pamhc2crops-1.16.3-1.0.2.jar",
+      "sha256": "5ebb51293d3e56ccf93875b7a4943577d78c1ee79401115230bb28cebbc7e832",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops/files/3276350"
+    },
+    "Immersive-Vehicles-": {
+      "file": "Immersive-Vehicles-1.16.5-25.0.0.jar",
+      "sha256": "54eb8e9a33f0ce12d5246488c4775f073ea544add9f87e4e877aff9ca5458252",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator/files/10155440"
+    },
+    "MTS-Official-": {
+      "file": "MTS-Official-Pack-1.16.5-V30.jar",
+      "sha256": "cc2180fb3fcfd4a88164949e18b16e6578da5cb327ffa6f7a2f9ee05e311b6ab",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/transport-simulator-official-vehicle-set/files/10156179"
+    },
+    "SereneSeasons-": {
+      "file": "SereneSeasons-1.16.5-4.0.1.130-universal.jar",
+      "sha256": "8376e799f1699c97e18bb21de018e178c1cfc35ba720b0182331b79d5457bfbd",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/serene-seasons/files/4537666"
+    },
+    "ToughAsNails-": {
+      "file": "ToughAsNails-1.16.5-4.1.0.9-universal.jar",
+      "sha256": "662b82191af2d27a4e1019b878ccc6d016b606fc7b8a1d7018d67bc77eff691a",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/tough-as-nails/files/3430873"
+    },
+    "WaterStrainer-": {
+      "file": "WaterStrainer-1.16.3-10.0.0.jar",
+      "sha256": "4d0b27aa6ac9ee94175b2e35178bf343e2d456badfc488778fa50b7f79cfd8a8",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/water-strainer/files/3073517"
+    },
+    "TConstruct-": {
+      "file": "TConstruct-1.16.5-3.3.4.335.jar",
+      "sha256": "a2a15f193f73b9e9418f18a3c99f31644c6ac61d9bf8119d17013c6b46fa0ac7",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/3695126"
+    },
+    "dynamiclights-": {
+      "file": "dynamiclights-1.16.5.1.jar",
+      "sha256": "ccc188be3139af5e71b4a675cf5ce8ea46b80f2be5eaec57a65dcbf47ac0460c",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamic-lights/files/3381556"
+    },
+    "Seed Drop-": {
+      "file": "Seed Drop-1.16.5-2.1.3.jar",
+      "sha256": "5d771fc4073831c5f4bc1d6810f3077d23bca823b3d751ab5a3f9baafed432bb",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/seed-drop/files/3543100"
+    },
+    "similsaxtranstructors-": {
+      "file": "similsaxtranstructors-1.16.5-1.0.22.jar",
+      "sha256": "6edc19f23ffa87cd7921e7e6d280a7abad05750068fa5524bc8d15534f4f7760",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/similsax-transtructors/files/3454516"
+    },
+    "Mantle-": {
+      "file": "Mantle-1.16.5-1.6.157.jar",
+      "sha256": "74fd7d71e4384d26b1e3f4f10088f52574a2937c5901c9ad57b0884ea88965ef",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mantle/files/3631982"
+    },
+    "prefab-": {
+      "file": "prefab-1.6.5.17.jar",
+      "sha256": "5f46285ea452b58c2d09e37a00ef4031f8e43c65e436655bc56e1cf42b38f675",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/prefab/files/8612310"
+    },
+    "whats-that-slot-": {
+      "file": "whats-that-slot-forge-1.2.2+1.16.5.jar",
+      "sha256": "8daea0af624c2207728f8b6bc328244a3d139411de165cdfc31ad0f583596e90",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/whats-that-slot/files/3609611"
+    },
+    "MineMenu-": {
+      "file": "MineMenu-1.16.4-1.8.7.jar",
+      "sha256": "4387070b9f945520146e9416fa4601e2faaea2bdeab8c6529478b37e7eae2ff4",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/minemenu/files/3111823"
+    }
+  },
+  "aa": {
+    "aa.zip": {
+      "url": "https://codeload.github.com/Ellpeck/ActuallyAdditions/zip/69c362c41e7cd797a051fed185065e68939e96f4",
+      "commit": "69c362c41e7cd797a051fed185065e68939e96f4",
+      "sha256": "6d17a1e23535432c528d171b6166c1e2f82a6043f198f8faa617f3eb16b6cd04",
+      "tree": "d3a00632ae3478aa07c4ba4e2df5a6810d37c1c53bd14ea3becd2e2507863c3f"
+    },
+    "moj.txt": {
+      "url": "https://piston-data.mojang.com/v1/objects/374c6b789574afbdc901371207155661e0509e17/client.txt",
+      "sha256": "7931ed6d723eceb1d621d05a76e10ddf643bf468c6ecf1c4ecf377bd72cf8b8c"
+    },
+    "annotations.jar": {
+      "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0.jar",
+      "sha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05"
+    },
+    "jsr305.jar": {
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+    }
+  },
+  "client_sha256": "00b5ebbc33e95ea88c1ab80601599c9827e9aa861d93ccc2cfcbbfd996e86263",
+  "mcp": {
+    "file": "de/oceanlabs/mcp/mcp_config/1.16.5-20210115.111550/mcp_config-1.16.5-20210115.111550-mappings.txt",
+    "sha256": "8e6553b5c9136c83edae0d5eb1094a01b1a9c929b4cddf26e7c58dd664b88be8"
+  }
+}

@@ -1,0 +1,7 @@
+匠魂 1.16 简体中文资源
+翻译由 CFPAOrg 与 Minecraft-Mod-Language-Package 贡献者提供。
+https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/tinkers-construct/1.16/tconstruct
+此处的 assets/tconstruct 资源来自该提交，其中藤蔓材质说明按英文原文修正了百分号转义，其余译文未改。
+这部分内容按 CC BY-NC-SA 4.0 许可共享。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+本说明单独适用于上述翻译资源，其他模组与其资源仍归各自作者所有。

@@ -1,0 +1,68 @@
+[
+  {
+    "original": "[合成指南书]GuideBook-1.9.4-1.6.2-CN.jar",
+    "original_sha256": "1c1878439676943a6d9c561ac54c4ca195a67f4163034b09b63a01699960c32c",
+    "id": "guidebook",
+    "file": "GuideBook-1.16.5-local-1.0.jar",
+    "sha256": "914cccd8d5c2f4fdefa5ff8645ea2250ecbe36ed0cc1f79ecee25e06fa9b63b3",
+    "source": "GuideBook.java",
+    "实现": "首次加入发放指南书。用书在工作台物品上方竖排合成。右键打开 JEI 配方分类，另一只手持物品则按物品查配方，潜行查用途。",
+    "差异": "复用 1.16.5 的 JEI 7.8 客户端界面，不含原版翻页 UI、独立一键摆放逻辑和旧 Thaumcraft 扩展。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  },
+  {
+    "original": "[不再有合成冲突]NoMoreRecipeConflict-0.5(1.10.2)-CN.jar",
+    "original_sha256": "694cfa4219bf1261e496964461df83d5d636a37ecbd22eb6948e722692f28fb7",
+    "id": "recipehandler",
+    "file": "NoMoreRecipeConflict-1.16.5-local-1.0.jar",
+    "sha256": "691b57ee254c0d23d79e1b6095b0e4afac79d27a8c9d922550993b37df2685f0",
+    "source": "RecipeConflict.java",
+    "实现": "原版背包 2×2 或工作台 3×3 出现多个结果时，左键点击结果格上方的序号查看下一项，右键查看上一项。服务端复查窗口、输入、配方和权限。",
+    "差异": "支持原版容器。排除容器返还物不同的配方以免原版扣料逻辑结算错误。输入或产出变化后可再次选择，不支持任意第三方工作台。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  },
+  {
+    "original": "Bullseye-Mod-1.10.2.jar",
+    "original_sha256": "043dbd6198d1e370b56f1829cc24b9b0ae1da0919171f1369ed9af19889ddd50",
+    "id": "bullseye",
+    "file": "Bullseye-1.16.5-local-1.0.jar",
+    "sha256": "8959d3d01f49b3311c581655308cc0b1ee2a32936e8b61b137da76d4931d14e6",
+    "source": "Bullseye.java",
+    "实现": "恢复训练、鸡蛋、灭火、钻石、爆炸、火焰、寒冰、闪电及 16 色染料箭，含 24 份配方、弓弩、发射器、弹体渲染和中英文条目。",
+    "差异": "旧版 metadata 分为 24 个独立 ID。保留本地旧配置中的爆炸破坏、火焰点燃和闪电效果，未重建旧配置 GUI、全部粒子、特殊盔甲染色与跨模组联动。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  },
+  {
+    "original": "InventoryTweaks-1.61-58.jar",
+    "original_sha256": "3bbb656eb87e04794eafaf2817b68cd619c288c1a889ffeb93e8ce34b36ac430",
+    "id": "inventorytweaks",
+    "file": "InventoryTweaks-1.16.5-local-1.0.jar",
+    "sha256": "d066699cf725a92d770f515fc4296431cfd3252a55e14179cbca778564cdb712",
+    "source": "InventoryTweaks.java",
+    "实现": "按现有规则 D LOCKED 锁定快捷栏。背包和普通箱子中按 R 或中键按类别整理。箱子右上角依次是按行、按列、按注册名整理。Ctrl+Shift+左键转移同类物品。主手用尽或损坏后补充同类物品。",
+    "差异": "不解析旧版数字 ID 规则树及自定义快捷键组合，不处理任意第三方容器。若 JEI 抢占 R，使用中键或重新绑定按键。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  },
+  {
+    "original": "Graves-Mod-1.10.2.jar",
+    "original_sha256": "af8300bc27478f04a4d7372a74cfb90e8a90723307a344ca6bfab415ae7ede33",
+    "id": "graves",
+    "file": "Graves-1.16.5-local-1.0.jar",
+    "sha256": "6a29e579444909d9c8aecf8abd060de0d097ca675e35bc4061c3835e62f19359",
+    "source": "Graves.java",
+    "实现": "复用 GraveStone Mod 1.0.7 的死亡存储。使用本机原版 OBJ 与声音，新增可合成的纪念碑，铁砧命名后放置、右键阅读。挖开真实死亡墓碑后，允许刷怪的非和平世界有 40% 概率生成具名守墓僵尸。",
+    "差异": "不创建第二个死亡容器。守墓者使用原版僵尸，不抢夺遗物，不锁定取物，未复刻旧玩家皮肤、Boss 栏与遗物随机销毁。原模型使用 1.16.5 的 forge:obj 加载器。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  },
+  {
+    "original": "Gendustry-Mod-1.10.2.jar",
+    "original_sha256": "1bd10d63c69c20444e5a2aa702f90c323b44532033e5fe0ce7e9214381a0a6bc",
+    "id": "gendustry",
+    "file": "Gendustry-1.16.5-local-1.0.jar",
+    "sha256": "4846c3e64e580758b784c969af565369b74b7defeb20fd8c2e85c2a71c97d734",
+    "source": "Gendustry.java",
+    "实现": "使用 Forestry 6.0.14 蜜蜂 API。恢复基因样本、模板、双等位基因刻印、完整模板雄蜂复制、公开无附加条件的突变组合，以及可独立工作的 27 格工业蜂箱和 21 种升级卡。可接 FE 或右键红石粉供电。",
+    "差异": "以机器双手交互替代旧 GUI。采样不消耗原蜜蜂。刻印只处理单只未交配蜜蜂。空蜂箱可为上方林业蜂箱加速。升级配方和界面有差异，其他物种、液体处理线、全机物流和旧档转换仍有缺口。",
+    "验证": "JDK 8 SRG 编译、字节码版本、ZIP CRC 和 JSON 结构检查通过。实际运行以整合包游戏日志为准。"
+  }
+]

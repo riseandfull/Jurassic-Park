@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[36,37)"
+license="Private"
+[[mods]]
+modId="jctest"
+version="1.0"
+displayName="本机自动验收"

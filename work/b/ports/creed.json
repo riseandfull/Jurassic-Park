@@ -1,0 +1,1112 @@
+{
+  "altairhelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "###",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:altairhelmet",
+      "count": 1
+    }
+  },
+  "altairbody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "* #",
+      "#*#",
+      "##*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:leather"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:altairbody",
+      "count": 1
+    }
+  },
+  "altairlegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "###",
+      "  #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:altairlegs",
+      "count": 1
+    }
+  },
+  "altairboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:leather"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:altairboots",
+      "count": 1
+    }
+  },
+  "eziohelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziohelmet",
+      "count": 1
+    }
+  },
+  "eziobody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "* #",
+      "#*#",
+      "##*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:iron_ingot"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziobody",
+      "count": 1
+    }
+  },
+  "eziolegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "  #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziolegs",
+      "count": 1
+    }
+  },
+  "ezioboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:iron_ingot"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:ezioboots",
+      "count": 1
+    }
+  },
+  "eziorehelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:ink_sac"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziorehelmet",
+      "count": 1
+    }
+  },
+  "eziorebody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "* #",
+      "#*#",
+      "##*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:ink_sac"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziorebody",
+      "count": 1
+    }
+  },
+  "eziorelegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "  #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:ink_sac"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziorelegs",
+      "count": 1
+    }
+  },
+  "ezioreboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:ink_sac"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:ezioreboots",
+      "count": 1
+    }
+  },
+  "eziobrutushelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:red_dye"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziobrutushelmet",
+      "count": 1
+    }
+  },
+  "eziobrutusbody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "*#*",
+      "*#*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:red_dye"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziobrutusbody",
+      "count": 1
+    }
+  },
+  "eziobrutuslegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "X#X",
+      "  X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:red_dye"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziobrutuslegs",
+      "count": 1
+    }
+  },
+  "eziobrutusboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:red_dye"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:eziobrutusboots",
+      "count": 1
+    }
+  },
+  "connorkenwayhelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    },
+    "result": {
+      "item": "minecreed:connorkenwayhelmet",
+      "count": 1
+    }
+  },
+  "connorkenwaybody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "*#*",
+      "*#*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:connorkenwaybody",
+      "count": 1
+    }
+  },
+  "connorkenwaylegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "X#X",
+      "  X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    },
+    "result": {
+      "item": "minecreed:connorkenwaylegs",
+      "count": 1
+    }
+  },
+  "connorkenwayboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      }
+    },
+    "result": {
+      "item": "minecreed:connorkenwayboots",
+      "count": 1
+    }
+  },
+  "edwardkenwayhelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:leather"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:edwardkenwayhelmet",
+      "count": 1
+    }
+  },
+  "edwardkenwaybody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "*#*",
+      "*#*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:iron_ingot"
+      },
+      "#": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:edwardkenwaybody",
+      "count": 1
+    }
+  },
+  "edwardkenwaylegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "X#X",
+      "  X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:leather"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:edwardkenwaylegs",
+      "count": 1
+    }
+  },
+  "edwardkenwayboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:iron_ingot"
+      },
+      "#": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:edwardkenwayboots",
+      "count": 1
+    }
+  },
+  "arnodorianhelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L#L",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:arnodorianhelmet",
+      "count": 1
+    }
+  },
+  "arnodorianbody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L L",
+      "*#*",
+      "*#*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:arnodorianbody",
+      "count": 1
+    }
+  },
+  "arnodorianlegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L#L",
+      "X#X",
+      "  X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:arnodorianlegs",
+      "count": 1
+    }
+  },
+  "arnodorianboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:arnodorianboots",
+      "count": 1
+    }
+  },
+  "shaycormachelmet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L#L",
+      "#X#",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:ink_sac"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:shaycormachelmet",
+      "count": 1
+    }
+  },
+  "shaycormacbody": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "* #",
+      "L*L",
+      "##*"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:ink_sac"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:shaycormacbody",
+      "count": 1
+    }
+  },
+  "shaycormaclegs": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L#L",
+      "#X#",
+      "  #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "X": {
+        "item": "minecraft:ink_sac"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:shaycormaclegs",
+      "count": 1
+    }
+  },
+  "shaycormacboots": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "L #",
+      "* *"
+    ],
+    "key": {
+      "*": {
+        "item": "minecraft:ink_sac"
+      },
+      "#": {
+        "item": "minecraft:white_wool"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:shaycormacboots",
+      "count": 1
+    }
+  },
+  "dagger": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " X "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "minecreed:dagger",
+      "count": 1
+    }
+  },
+  "daggerofbrutus": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "III",
+      "RGR",
+      " I "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:gold_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "item": "minecreed:daggerofbrutus",
+      "count": 1
+    }
+  },
+  "mcthrowingknife": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "X X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:leather"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcthrowingknife",
+      "count": 2
+    }
+  },
+  "syringe": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " X ",
+      " # "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "item": "minecreed:syringe",
+      "count": 1
+    }
+  },
+  "mcmedicine": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " W ",
+      " E ",
+      " S "
+    ],
+    "key": {
+      "S": {
+        "item": "minecreed:syringe"
+      },
+      "W": {
+        "item": "minecraft:water_bucket"
+      },
+      "E": {
+        "item": "minecraft:mushroom_stew"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcmedicine",
+      "count": 1
+    }
+  },
+  "mcpoison": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " W ",
+      " E ",
+      " S "
+    ],
+    "key": {
+      "S": {
+        "item": "minecreed:syringe"
+      },
+      "W": {
+        "item": "minecraft:water_bucket"
+      },
+      "E": {
+        "item": "minecraft:fermented_spider_eye"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcpoison",
+      "count": 1
+    }
+  },
+  "weaponaltairsword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      "#D#"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "result": {
+      "item": "minecreed:weaponaltairsword",
+      "count": 1
+    }
+  },
+  "weaponcommonsword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      " G "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:weaponcommonsword",
+      "count": 1
+    }
+  },
+  "weaponcaptainssword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      "GGG"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:weaponcaptainssword",
+      "count": 1
+    }
+  },
+  "weaponedwardkenwaysuniquesword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:weaponedwardkenwaysuniquesword",
+      "count": 1
+    }
+  },
+  "weaponfrenchcutlasssword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      "XX "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:weaponfrenchcutlasssword",
+      "count": 1
+    }
+  },
+  "weapontemplarsword": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      " # ",
+      "#X#"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "minecreed:weapontemplarsword",
+      "count": 1
+    }
+  },
+  "hiddenblade": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "## ",
+      "XXX",
+      "## "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:leather"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:hiddenblade",
+      "count": 1
+    }
+  },
+  "crossbow": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "X#X",
+      " # "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:stick"
+      },
+      "X": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "minecreed:crossbow",
+      "count": 1
+    }
+  },
+  "mcbolt": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "#  ",
+      " X ",
+      "  Z"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:flint"
+      },
+      "X": {
+        "item": "minecraft:stick"
+      },
+      "Z": {
+        "item": "minecraft:feather"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcbolt",
+      "count": 4
+    }
+  },
+  "hiddengun": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "minecreed:hiddenblade"
+      },
+      {
+        "item": "minecreed:gun"
+      }
+    ],
+    "result": {
+      "item": "minecreed:hiddengun",
+      "count": 1
+    }
+  },
+  "gun": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "# #",
+      "# #",
+      "# #"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:gun",
+      "count": 1
+    }
+  },
+  "mcbullet": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " # ",
+      "#X#",
+      " # "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcbullet",
+      "count": 8
+    }
+  },
+  "hiddenhookblade": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "## ",
+      "XXX",
+      "##X"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:leather"
+      },
+      "X": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:hiddenhookblade",
+      "count": 1
+    }
+  },
+  "mctomahawk": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "#X ",
+      " X "
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      },
+      "X": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "minecreed:mctomahawk",
+      "count": 1
+    }
+  },
+  "phantombladehbm": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "###",
+      "SHS"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:stick"
+      },
+      "H": {
+        "item": "minecreed:hiddenblade"
+      },
+      "S": {
+        "item": "minecraft:string"
+      }
+    },
+    "result": {
+      "item": "minecreed:phantombladehbm",
+      "count": 1
+    }
+  },
+  "mcphantombladedarts": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "#",
+      "#"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcphantombladedarts",
+      "count": 8
+    }
+  },
+  "mcbomb": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "ISI",
+      "SGS",
+      "ISI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:gunpowder"
+      },
+      "S": {
+        "item": "minecraft:sand"
+      }
+    },
+    "result": {
+      "item": "minecreed:mcbomb",
+      "count": 1
+    }
+  }
+}

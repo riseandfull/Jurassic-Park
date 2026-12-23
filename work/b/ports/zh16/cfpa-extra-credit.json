@@ -1,0 +1,62 @@
+{
+  "codechickenlib": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/codechicken-lib-1-8/1.16/codechickenlib",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "00c2b1cc0f4b05f7764649ce9985cf396271b241609df9291f5038e787157fe4",
+    "补入": 8
+  },
+  "cookingforblockheads": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/cooking-for-blockheads/1.16/cookingforblockheads",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "099f6539639378b44204a6b58a2797c6f2624dcff4fb45f99d543584cf736bde",
+    "补入": 4
+  },
+  "mantle": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/mantle/1.16/mantle",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "e3284dab5dd26013e602a70d73d5299bdeeb3e6b3f5a6a5875c94e9fe7f59061",
+    "补入": 23
+  },
+  "pamhc2crops": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/pams-harvestcraft-2-crops/1.16/pamhc2crops",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "fc9460bcc838edd96352ae31b3f7bb9f075ee31e139a80c20a7e11b27bea57ff",
+    "补入": 261
+  },
+  "pamhc2foodcore": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/pams-harvestcraft-2-food-core/1.16/pamhc2foodcore",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "51c5fc318956fa5cf1a766f86860e82aac01054b5f34592f9b88d0be888683c2",
+    "补入": 136
+  },
+  "pamhc2foodextended": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/pams-harvestcraft-2-food-extended/1.16/pamhc2foodextended",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "3421230f978dc6e3fd954a8d803485b0cf6d6079aeac7b34932e5f9dcea7e62e",
+    "补入": 881
+  },
+  "pamhc2trees": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/pams-harvestcraft-2-trees/1.16/pamhc2trees",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "695c90cb941619c52c6450874926689f63402f73b64664c7239fc7af6400c905",
+    "补入": 153
+  },
+  "patchouli": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/patchouli/1.16/patchouli",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "3f9aa8ecd84b23e1a8fb6df65645ebfa2b4917efc67cd9ade5cff887c8bae00f",
+    "补入": 5
+  },
+  "toughasnails": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/tough-as-nails/1.16/toughasnails",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "d57377977507c8de81227d85dce199861b2b83d12977751b6d1e30021ae5871c",
+    "补入": 12
+  },
+  "waterstrainer": {
+    "源": "https://github.com/CFPAOrg/Minecraft-Mod-Language-Package/tree/8ea813e02527b6ee8a9ed385090a9b630caaa462/projects/assets/water-strainer/1.16/waterstrainer",
+    "版本": "8ea813e02527b6ee8a9ed385090a9b630caaa462",
+    "原件SHA256": "1bc92184a103cab4cf8ad8947febe3b19f98a6ac892a6b5ba8eb86cd625a8b36",
+    "补入": 18
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key_keybind.baublesinventory": "key.keyboard.b:ALT",
+  "key_key.jei.showRecipe": "key.keyboard.semicolon",
+  "key_Open configuration screen": "key.keyboard.m",
+  "key_key.socialInteractions": "key.keyboard.p:CONTROL",
+  "key_Options.Reload": "key.keyboard.p:ALT",
+  "key_key.binocular.mark": "key.keyboard.p:SHIFT",
+  "key_Build Current Structure": "key.keyboard.v:ALT",
+  "key_key.journeymap.minimap_type": "key.keyboard.right.bracket:CONTROL",
+  "key_key.binocular.info": "key.keyboard.i:ALT",
+  "key_Force Play": "key.keyboard.o:ALT"
+}

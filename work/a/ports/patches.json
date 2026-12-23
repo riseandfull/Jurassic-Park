@@ -1,0 +1,38 @@
+{
+  "Experience-Rings": [
+    "Jurassic-xprings-1.16.5-local-1.0.0.jar",
+    "三种经验戒指、地牢获取、两级升级、分解、储存与佩戴拾取。使用 Baubles Reborn。只允许向其他玩家转出已存经验，移除旧版随机夺取经验。"
+  ],
+  "Durability Show": [
+    "Jurassic-durabilityshow-1.16.5-local-1.0.0.jar",
+    "右下角装备与双手耐久度、提示和 H 显隐。Shift+H 选择四角和颜色，配置写盘并支持渐入滑动。"
+  ],
+  "Binocular-": [
+    "Jurassic-binocular-1.16.5-local-1.0.0.jar",
+    "右键观察、滚轮变焦、锁定、夜视、测距和六个持久目标标记。O 打开列表，权限允许时可传送。"
+  ],
+  "[更多剪": [
+    "Jurassic-shear-1.16.5-local-1.0.0.jar",
+    "剪取六种生物、回复、苦力怕互动、两套皮甲与仇恨效果。保留实体和装备，改用时间及环境条件恢复。未替换剪后生物外观。"
+  ],
+  "Apple-Shields": [
+    "Jurassic-apple_shields-1.16.5-local-1.0.0.jar",
+    "五种苹果盾、白苹果、自动修复和铁砧修复。RF 改用 Forge Energy，盾牌使用新模型及原版格挡声音。"
+  ],
+  "[1.10.2]": [
+    "Jurassic-simplycaterpillar-1.16.5-local-1.0.0.jar",
+    "3×3 自动掘进、燃料、七种组件、储物、收集、焚烧、基础加固和装饰。提供 16 格加固图、10 组装饰、12 项焚烧筛选、分页储物、教程与钻片占位。"
+  ],
+  "Custom-Drones": [
+    "Jurassic-drones-1.16.5-local-1.0.0.jar",
+    "四级无人机、42 种功能模块、控制器、收集与卸货、飞行、运输、采矿、战斗和镜头。重写实体与模型，固定同等级装配，支持 32 个巡航点和 RGB 喷漆，简化工作台和界面，未兼容旧机体存档。"
+  ],
+  "cyberware": [
+    "Jurassic-cyberware-1.16.5-local-1.0.0.jar",
+    "手术、充电、40 个义体、精华排异、机械僵尸、经验胶囊与抑制药。手术面板可指定卸载义体。重写供电及效果，未恢复原生器官移除、人体模型及跨模组 API。"
+  ],
+  "AppleCore-": [
+    "Jurassic-applecore-1.16.5-local-1.0.0.jar",
+    "适配营养查询、饥饿和耗尽读写、进食通知与作物成长事件。Diet 处理膳食衰减。未移植旧 ASM 注入、全部体力事件和 GUI，原版 1.10.2 附属模组不能直接加载。"
+  ]
+}
