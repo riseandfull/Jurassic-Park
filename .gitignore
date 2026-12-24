@@ -128,3 +128,6 @@ saves/
 !/work/r7/shader_report_visual.json
 !/work/r7/lang_verify_audit-*.json
 !/work/r7/registry_report.json
+!/handoff/Jurassic-Fixes-1.16.5.zip
+!/handoff/Jurassic-851a2c80f1bbb2a7c641-ports35.zip
+/cloud-work/

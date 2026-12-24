@@ -1,0 +1,508 @@
+{
+  "候选": "851a2c80f1bbb2a7c641",
+  "文件": {
+    "mods/ActuallyAdditions-1.16.5-1.1.52-local.jar": {
+      "分类": "移植",
+      "组": "aa",
+      "sha256": "164d6f84331003744e0f16b65a6f64008f2d6aea7242e2c24d26f98692a5ac35",
+      "字节": 4784635,
+      "entries": "82991bb2d375c6407701724a9104650bc22896eac1e97176a1cf388e8fa6d552"
+    },
+    "mods/Ambience-1.16.5-1.0.0.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "367f49c96037f38ae805d66dcd8fed880b679d23b5e81538a518460059c13a37",
+      "字节": 3915251,
+      "entries": "82cd7d954990eadcc5d0d3581663b738d4d7ada3c63a1dac5c8a9eff9c2d59cd"
+    },
+    "mods/baubles-1.8.7.1-1.16.5.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "c07e39a9d5eac43e795d539d79f90c9bf7b0461731e5234d52495c26b65696e6",
+      "字节": 155555
+    },
+    "mods/baublesinterface-1.0.0.1.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "a609eabd3cc5cd43bcc232f03711cba1544689a1b2ffa5d5299a656f76021e3d",
+      "字节": 53162
+    },
+    "mods/bdlib-1.17.1.11-mc1.16.5.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "0a58c7e8c66cd65d71a10375dd18c29221c1b98b2db68e4a8bd0653014fc88ad",
+      "字节": 1153487
+    },
+    "mods/bouncing-balls-1.16.5-11.0.0.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "e7af5c0bd2a0ca56a7e408d780524e4a7eec123d5e51972a53075f8755b6140b",
+      "字节": 98436
+    },
+    "mods/bouncing-balls-api-1.16.5-1.1.1.0.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "12cc96b84d4df924b725523a659e558fb3e82795c3c7579702798e0a12fe5239",
+      "字节": 73908
+    },
+    "mods/Bullseye-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "8959d3d01f49b3311c581655308cc0b1ee2a32936e8b61b137da76d4931d14e6",
+      "字节": 64432,
+      "entries": "43eff4ec185f48acccea85bb4a6eff9d295cd9ae08ff47f69b36a0feaa68770f"
+    },
+    "mods/CodeChickenLib-1.16.5-4.0.7.445-universal.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "c826289fe240b876cdc54d974cb23a841ca8a68251f8f0f9463cd08ccab0750b",
+      "字节": 636499
+    },
+    "mods/ColossalChests-1.16.5-1.8.0.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "3772bdffc0c18bd60f491939de0cd1cfdba978c766d2e854aa78888b52e7bc8b",
+      "字节": 215466
+    },
+    "mods/common-networking-forge-1.0.6-1.16.5.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "58abfb5d53eff96c7b7270d073771128fa3e3d2e575cd56cbc9cf203026d7645",
+      "字节": 21176
+    },
+    "mods/CookingForBlockheads_1.16.5-9.3.4.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "f15e0dd72def3b4f36b03e5175f4fb94853dce0128abae050531312f384a1dc4",
+      "字节": 683179
+    },
+    "mods/corail_recycler-1.16.5-5.2.1.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "bd20d7f4c0497207f16b77683c2bcc22133123f68b753aa38bddb14ddad8893b",
+      "字节": 232747,
+      "entries": "43dd903eb82914194b43d669e56c5a67dbea46ce4e6205fea211a597c1643f3c"
+    },
+    "mods/CustomSkinLoader_Universal-15.2.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "043d0828483746391209f948d36bed8d14b86b7aece87dca83e60fec6d802a6c",
+      "字节": 224975
+    },
+    "mods/CyclopsCore-1.16.5-1.13.0.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "3ac9a18a5a4f18f227dced31ae9a98e0198613b83d480ea10e712146ddac4667",
+      "字节": 844309,
+      "entries": "9569e78cde02892b93123c9ed0dffa0e94075f0621eaf3d9d4aabd1e728269ef"
+    },
+    "mods/dynamiclights-1.16.5.1.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "ccc188be3139af5e71b4a675cf5ce8ea46b80f2be5eaec57a65dcbf47ac0460c",
+      "字节": 31546
+    },
+    "mods/EnderStorage-1.16.5-2.8.0.170-universal.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "4c0692751249f84cd0c33da5231c899c578618720236efa7a4aab9d858507b2a",
+      "字节": 214789
+    },
+    "mods/forestry-1.16.5-6.0.14.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "307c01abdce96191b1cb5e3086bdc1ef94310bb75a9f5187d07f3d71e3880a7c",
+      "字节": 7109705
+    },
+    "mods/Gendustry-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "b01a168363191c521474dd9ce2ce5479b9d6e38bd54f6fd252a6526157225d6d",
+      "字节": 408842,
+      "entries": "16a0a17a1ad906ab583ed973deb7cb53e6935c29aefdaa56deb6651f6cbb3dd9"
+    },
+    "mods/Graves-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "6a29e579444909d9c8aecf8abd060de0d097ca675e35bc4061c3835e62f19359",
+      "字节": 222201,
+      "entries": "b485a07c0b2e27bf8f3b6bd688543e76730645e3555151cbf0ce9b5b5229b1b0"
+    },
+    "mods/gravestone-1.16.5-1.0.7.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "96fcf52b4931a9b7dffe21683ad6ad7598fe39497e2af478b4a2492a5ebbba0a",
+      "字节": 234509
+    },
+    "mods/GuideBook-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "914cccd8d5c2f4fdefa5ff8645ea2250ecbe36ed0cc1f79ecee25e06fa9b63b3",
+      "字节": 46740,
+      "entries": "2fbddfaad55583bc8b00e30fe6ea92388bbc2a2fe89efa25b76e0efcd2f06bd2"
+    },
+    "mods/Immersive-Vehicles-1.16.5-25.0.0.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "54eb8e9a33f0ce12d5246488c4775f073ea544add9f87e4e877aff9ca5458252",
+      "字节": 5881045,
+      "entries": "af7ea13c6fec0437a1a2c3617b3352779e3ee412de72fcdc22d099f3a791e245"
+    },
+    "mods/ImmersiveCraft-LocalPort-1.16.5-0.2.0.jar": {
+      "分类": "移植",
+      "组": "local",
+      "sha256": "f7a63395f8a9fd58b7eedf83caa2d2789f3e05e9a532bcc54bd46eec5165fc30",
+      "字节": 96551,
+      "entries": "53980c24f14af1439f878a2e6e12769628ac371482a12255b84aec888958834f"
+    },
+    "mods/InventoryTweaks-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "d066699cf725a92d770f515fc4296431cfd3252a55e14179cbca778564cdb712",
+      "字节": 77119,
+      "entries": "c79fc14b24be01fe06211ce526dd18ff70c35132303302dcfa03e481ead46179"
+    },
+    "mods/jei-1.16.5-7.8.1.1018.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "aae37e2192a635edc44c49721d3622b973a109e80deefd3fe60c0b2990ddd1e2",
+      "字节": 820970
+    },
+    "mods/journeymap-forge-1.16.5-6.0.11.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "83748c87d03ce3a2e8a4788eda95b54d8798f01dc36725245e1c95fceb203fa3",
+      "字节": 4429333
+    },
+    "mods/Jurassic-apple_shields-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "e1333fd1c8f913193456426879ff0b84ee8eb7db82622c04ade452f6762e2099",
+      "字节": 56101,
+      "entries": "0e1d7765ac669de1b4cb09e57af040a54fc2f4087bad1ae6d79e9290ffe3d67b"
+    },
+    "mods/Jurassic-applecore-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "d772904bebd3cdad73781d8124246eac7d1acf11f329ad85c4b07bf00ac9acdd",
+      "字节": 44986,
+      "entries": "41d6f07e372cde35f125bbeeaf71a02f0d627fad5ecfa6c7a57b5a1d99a5ff2b"
+    },
+    "mods/Jurassic-binocular-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "167f425fb789d129c385d509f01052d14c47fa6e719fc7a3644393704e999184",
+      "字节": 37643,
+      "entries": "67b7f5d6d092a271765c15da012d30add42da8efe69428badb94ded1d0817b44"
+    },
+    "mods/Jurassic-Classic-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "classic",
+      "sha256": "b5462a4913d4595f364c5fb0d78636e3b66513edb045af491faa8d5f4047e271",
+      "字节": 5998,
+      "entries": "222cb99dc9da386fd4c627be55316c2a5072ce16038cb8da696222011c59dae9"
+    },
+    "mods/Jurassic-cyberware-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "10a7367e23ae3614803625251e57bbd22a4460ebff4701c3ca25845e5c3b7a16",
+      "字节": 164832,
+      "entries": "3bdaf490922ce84177d9102a0946085296e5c9c2f4ac285b8a0113120d3a17d6"
+    },
+    "mods/Jurassic-drones-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "10501bfa31c39d3821df9c5fbf774ba87b5be36b6228c7b0349046bd19045aef",
+      "字节": 483328,
+      "entries": "550170153b2fc972dee5b3d40a9b56cee31f3d246cfdd76d6f9546ebbf660dd0"
+    },
+    "mods/Jurassic-durabilityshow-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "d8d116bae7377ca6e46b39a1d9fb85f6d48c40c9d88489cb3b3830ed0ddb65f1",
+      "字节": 12607,
+      "entries": "1b321439f1fbbac98c67c4e413fe8d6b987aef45e8774eaa7b0185d10d0fd1de"
+    },
+    "mods/Jurassic-Forestry-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "forest",
+      "sha256": "9b4e0fcc12a051f39f094c255d0d5be17e0dca3f6c1f879f1dbe84d529dcea42",
+      "字节": 295300,
+      "entries": "eef23b1fca734890f26f1f8cae1dacdfc8af7fcfae98e7b61c1f662b73684113"
+    },
+    "mods/Jurassic-Lights-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "lights",
+      "sha256": "024139b22e4b30d87fbb54e61570ddd4231a623869248d524d70342e91feca66",
+      "字节": 17467,
+      "entries": "1349f36e508b618721df32e5a17397e46a2e7bb9330bad1b8e2fc3b3f8a3d21c"
+    },
+    "mods/Jurassic-MFS-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "flight",
+      "sha256": "0e2f91f652f40ef346152281164f91316ff72cc2b688dddf05be0e7777dceb83",
+      "字节": 1091541,
+      "entries": "e9a9f7164e8c10df29207af458f569addb78bf88a81cfeebc4ba9db051846d5b"
+    },
+    "mods/Jurassic-Placeable-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "placecompat",
+      "sha256": "ae9388eaeda495bbd3775ee4e85e144ac93ea09bcf1b2d2c5c8110e6352dedbe",
+      "字节": 923344,
+      "entries": "1241287c40db847686a1b43e29436d767138881f57fa0f911de554951c2be250"
+    },
+    "mods/Jurassic-shear-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "35f6759d0f7d2afe365f8de8d6b7716aa1d83b25e300182cb551a769393f9326",
+      "字节": 54198,
+      "entries": "2ae272ee9e81bf29c59f470e20579bdb17d904cee19d12b90214c48b23066916"
+    },
+    "mods/Jurassic-simplycaterpillar-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "e337e4aef3d489aba8f13b4edc23bfb80d8462bdaa522cd4d296b3f79d6a8f48",
+      "字节": 62531,
+      "entries": "b9017c54316a6321ffcdbf741d801d65844ad86d5aa72554b6c6b6faf3af1503"
+    },
+    "mods/Jurassic-survival-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "survival",
+      "sha256": "b24d5da4dffd8464763feff94fa3f3f50eb60e8b1a1d6a44534720f81e5fa620",
+      "字节": 838369,
+      "entries": "72abf20e76c72afd186b2d776734d8a367e6e0d422d140ad1321f205159d17ad"
+    },
+    "mods/Jurassic-tconstruct-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "tconstruct",
+      "sha256": "e1666aa8627a3a0585d4c023c0d1ad8ecbc83cd3d5ba1dce8d4a8b4e8f073aa6",
+      "字节": 1661680,
+      "entries": "781e6900b1afddd535ab05af4a1ecbc5000479d240e926d50c25b5ba8ff22157"
+    },
+    "mods/Jurassic-Utilities-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "tools",
+      "sha256": "d3e047f6539b838235848a5dfffe4b781e1e23106a5384abfe077ee54e54763e",
+      "字节": 39329,
+      "entries": "0393cd7732c77cb0b51fca9682fa83868015dbe9f864b395fd1f64843a42f7cc"
+    },
+    "mods/Jurassic-xprings-1.16.5-local-1.0.0.jar": {
+      "分类": "移植",
+      "组": "a",
+      "sha256": "1ec5ae88abd6d2d3a91b5a464132a7095c5d4450820f0ce69d3fe837c8221bed",
+      "字节": 18839,
+      "entries": "e9592c87a3f70219fa300bf16566be97e10719b444545f566186ceea06dd9635"
+    },
+    "mods/jurassic_creed-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "0f9bd4ef154d126709d79fc40c031feb0aadba437e9cae33ba9c80f0df628924",
+      "字节": 204628,
+      "entries": "c9e2a839f58ad3ccdf2f936fc2a5b09c100f5ebdff155dc33666e5840acca6a6"
+    },
+    "mods/jurassic_diet-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "0c0199145b572fecbf2659f216dc7bea86ec357ef0281e361b5b90827c089835",
+      "字节": 67592,
+      "entries": "c941056246806960ec3745b7bdcd67c51731b1831d125f0b19708490c0c55116"
+    },
+    "mods/jurassic_field-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "a99e0c625273515f1f1f4addf644df7e98bba893263b3187214da4db2f67fddc",
+      "字节": 44797,
+      "entries": "ba8f04829d607cd78b6090309b0c59a85bfe7beb0898e37aded4e785960466d3"
+    },
+    "mods/jurassic_flight-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "fa1bb751b7be3c36a3dfd19a1c8eb79b0a34b6118b0fc7616ef83f42e32575a6",
+      "字节": 92817,
+      "entries": "042b74dfc812dd61b553e05a6f55292221867c013c45260bae3504d153a57ec3"
+    },
+    "mods/jurassic_gods-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "a472fd17355b9d8ca844b47a6d334a44893298623a5c9f736bb5f349b3c0c42e",
+      "字节": 538687,
+      "entries": "b58bb20976bc1dcb57e96f8b3f3f33e780e8ae9214199d540f9583bd21d53be7"
+    },
+    "mods/jurassic_ribbons-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "ec7a6e4a7aba4a0c88e55fd14ebe6ab36107e1e2b3d2e2e3794eccbbe4cb3c11",
+      "字节": 70064,
+      "entries": "09a08a2db571dbe05b38f4b9b84358360b30ccdfc6b0baddd295f1eff5b20602"
+    },
+    "mods/jurassic_tools-1.16.5-1.0.0.jar": {
+      "分类": "移植",
+      "组": "b",
+      "sha256": "ffa8df36beac04e2a0ce11cdef048970531b44717d1528eb89d05c4f43d2b2a9",
+      "字节": 763247,
+      "entries": "6b05b0b230207a91f58598a63aa13849fbe5c2a4127271f76c81c9a06a2c9bd7"
+    },
+    "mods/JurassiCraft-LocalPort-1.16.5-0.7.0.jar": {
+      "分类": "移植",
+      "组": "jc",
+      "sha256": "db4010cb701d2fd26087b6c3a62aa09e2d2009a96da5747604057a3735b924a1",
+      "字节": 11951235,
+      "entries": "15c889d9bd4a72be3bc8ff27b9ee2f36d00425b2b7a3a837c6f529cf9cf115bf"
+    },
+    "mods/Mantle-1.16.5-1.6.157.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "74fd7d71e4384d26b1e3f4f10088f52574a2937c5901c9ad57b0884ea88965ef",
+      "字节": 806737
+    },
+    "mods/MineMenu-1.16.4-1.8.7.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "4387070b9f945520146e9416fa4601e2faaea2bdeab8c6529478b37e7eae2ff4",
+      "字节": 238769
+    },
+    "mods/MTS-Official-Pack-1.16.5-V30.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "cc2180fb3fcfd4a88164949e18b16e6578da5cb327ffa6f7a2f9ee05e311b6ab",
+      "字节": 71153688,
+      "entries": "92d256f4db7b55c4a5b89f591e6d26d45f948648dcde44f36a391611fc878dbd"
+    },
+    "mods/NoMoreRecipeConflict-1.16.5-local-1.0.jar": {
+      "分类": "移植",
+      "组": "sh",
+      "sha256": "691b57ee254c0d23d79e1b6095b0e4afac79d27a8c9d922550993b37df2685f0",
+      "字节": 16744,
+      "entries": "1e81261aed7782380e8a6aba23bc566b684037a9d8f49e336e5241ffc8aacca2"
+    },
+    "mods/OptiFine_1.16.5_HD_U_G8.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "3c76bc90ed44bce567cee7c20eb2c4361926f23a86e5367d596f6e624d0b494f",
+      "字节": 6046996
+    },
+    "mods/pamhc2crops-1.16.3-1.0.2.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "5ebb51293d3e56ccf93875b7a4943577d78c1ee79401115230bb28cebbc7e832",
+      "字节": 804052
+    },
+    "mods/pamhc2foodcore-1.16.3-1.0.2.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "e4414d35013e746e5b06256a08dd957a814b17cebcb035899a84a3692d08b544",
+      "字节": 328828
+    },
+    "mods/pamhc2foodextended-1.16.3-1.0.5.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "047235453ccd0e795d448b8c758f02e92d8efdf9d82f548118d95476e4026080",
+      "字节": 1898499,
+      "entries": "e485ecf697b68d7b5bacfe82b79fa65aecd628b59c6728aeaab3f6923fadfc03"
+    },
+    "mods/pamhc2trees-1.16.3-1.0.2.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "58e3444292f82c43a8faa64c9765106b03fc6ee442609ac72c5bfe72e93b8198",
+      "字节": 545318
+    },
+    "mods/Patchouli-1.16.4-53.3.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "691b66041157601d1b89e7ff66d1d7ab08b97a3f1163caf600bfaceef5a1cc88",
+      "字节": 593352
+    },
+    "mods/placeableitems-4.5.1.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "81ff03dee872fe6f2636c9d21d924f0e0f8cb097472f79fc717af36a6aa5542c",
+      "字节": 544443
+    },
+    "mods/prefab-1.6.5.17.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "5f46285ea452b58c2d09e37a00ef4031f8e43c65e436655bc56e1cf42b38f675",
+      "字节": 8862378
+    },
+    "mods/ScalableCatsForce-2.13.10-build-11-with-library.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "018c4a78378221fe28eaceabb8c847eebfa0050a765c514e66812ed226791ea9",
+      "字节": 17447191
+    },
+    "mods/Seed Drop-1.16.5-2.1.3.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "5d771fc4073831c5f4bc1d6810f3077d23bca823b3d751ab5a3f9baafed432bb",
+      "字节": 28335
+    },
+    "mods/SereneSeasons-1.16.5-4.0.1.130-universal.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "8376e799f1699c97e18bb21de018e178c1cfc35ba720b0182331b79d5457bfbd",
+      "字节": 148212
+    },
+    "mods/similsaxtranstructors-1.16.5-1.0.22.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "6edc19f23ffa87cd7921e7e6d280a7abad05750068fa5524bc8d15534f4f7760",
+      "字节": 26649
+    },
+    "mods/SonarCore-LocalPort-1.16.5-0.2.0.jar": {
+      "分类": "移植",
+      "组": "local",
+      "sha256": "8fbfe7cb0ec19d0d4815310d3839d46b4a21ba854e12c08c94fbcfa2329274c2",
+      "字节": 1717757,
+      "entries": "4b909c2b6b0cbd9e784a4f1db5b474e3e95dfbd8ea0027c55369e08ded7532bc"
+    },
+    "mods/TConstruct-1.16.5-3.3.4.335.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "a2a15f193f73b9e9418f18a3c99f31644c6ac61d9bf8119d17013c6b46fa0ac7",
+      "字节": 10927812
+    },
+    "mods/Totemic-LocalPort-1.16.5-0.2.0.jar": {
+      "分类": "移植",
+      "组": "local",
+      "sha256": "7fba4d245756cc09ab229f35897bfac646c77842293cfe696112ccb58ec14ba1",
+      "字节": 703578,
+      "entries": "3ff06c7011174faa906ede06829249dbf6cd20fd3ae66a6b569085d45a06625b"
+    },
+    "mods/ToughAsNails-1.16.5-4.1.0.9-universal.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "662b82191af2d27a4e1019b878ccc6d016b606fc7b8a1d7018d67bc77eff691a",
+      "字节": 136265
+    },
+    "mods/WaterStrainer-1.16.3-10.0.0.jar": {
+      "分类": "修补",
+      "组": "fixes_extra",
+      "sha256": "4d0b27aa6ac9ee94175b2e35178bf343e2d456badfc488778fa50b7f79cfd8a8",
+      "字节": 229455,
+      "entries": "6e565f98ecf5c03a075ca961ffcd816a4b85cf719a9fdeaaf5ab466bf6454b99"
+    },
+    "mods/whats-that-slot-forge-1.2.2+1.16.5.jar": {
+      "分类": "上游",
+      "组": "upstream",
+      "sha256": "8daea0af624c2207728f8b6bc328244a3d139411de165cdfc31ad0f583596e90",
+      "字节": 61501
+    },
+    "resourcepacks/Jurassic-Fixes-1.16.5.zip": {
+      "分类": "资源",
+      "组": "fixes",
+      "sha256": "d15b68ad1d6bd4314bd5496b0e33e694f8c026f98cd5f24fee78f18aad0652b0",
+      "字节": 301436,
+      "entries": "317a27457e8eb52a00cd16b7a2c958c5b191ff7a9fb238c79dd149c38168b4b6"
+    }
+  },
+  "本机附件": {
+    "Jurassic-851a2c80f1bbb2a7c641-ports35.zip": {
+      "sha256": "f7a73b9c9ab7cd775b1e0d38944fdafab3b95ab2ee39a7e0b3d67aea6c3a08f7",
+      "字节": 27986875
+    },
+    "Jurassic-851a2c80f1bbb2a7c641-mods74.zip": {
+      "sha256": "a028054ad2c12aed2aac30a4f32d4ee6808794dbae90021f86c8a85b618d4716",
+      "字节": 175851240
+    }
+  }
+}

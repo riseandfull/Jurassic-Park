@@ -1,9 +1,11 @@
 # 给 Claude 的提示词
 
+**云端优先读 [Claude 云端接续](Claude云端接续.md)。** 仓库已补入第十四批 35 个移植模组、修复资源包与七项离线修补工具。只有 Git 时按该文档准备依赖。本机联测仍需完整环境。
+
 将下面整段发给 Claude Code。原工作站请直接打开 `F:\zzzProject\jurassic`，保留被 Git 忽略的本机开发材料。
 
 ```text
-请接手当前 Jurassic 工程，默认用简体中文，直接继续开发和验证。先读 CLAUDE.md、docs/交接文档.md、work/r7/记忆/00 从这里继续.md 和 02 未完成和下一步.md。运行 git status -sb 和 python -B -X utf8 handoff/verify.py。在原工作站完整目录再运行 python -B -X utf8 handoff/verify.py --local。已有新进展时以当前代码、配对哈希与最新测试记录为准。
+如果你在云端，先读 docs/Claude云端接续.md，按 35 个移植版、32 个上游版和 7 个修补版分类，复用已有成品。请接手当前 Jurassic 工程，默认用简体中文，直接继续开发和验证。先读 CLAUDE.md、docs/交接文档.md、work/r7/记忆/00 从这里继续.md 和 02 未完成和下一步.md。运行 git status -sb 和 python -B -X utf8 handoff/verify.py。在原工作站完整目录再运行 python -B -X utf8 handoff/verify.py --local。已有新进展时以当前代码、配对哈希与最新测试记录为准。
 
 目标是把原 1.10.2 整合包完整升级到 Minecraft 1.16.5 / Forge 36.2.42。优先补剩余模组功能，有适用上游版本先用，没有就依原包源码和素材移植，随后处理资源包和光影，补齐未来升级总结。按原包 62 项核对真实玩法，区分已编译、已实测、已部署。
 
